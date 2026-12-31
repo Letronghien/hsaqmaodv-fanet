@@ -1,0 +1,6 @@
+*.tgz
+results/*/raw/
+__pycache__/
+ChuyenDe/
+!results/raw/*.tgz
+.vscode/

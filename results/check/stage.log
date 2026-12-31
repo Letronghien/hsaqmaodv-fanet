@@ -1,0 +1,919 @@
+== stage check, start 2026-12-29 09:23:39, host ns3-uav.us-central1-a.c.project-47721289-7bdf-497d-8e8.internal, user thayhiendaytoan, 8 CPU
+== repo commit f80aad7 Workflow: deploy key for read-only access from the VM
+== clone ns-3.48
+ns-3 commit: d2add90b452d600cfb4859baed8e9ea633519447
+== apply ns3-patches
+applied wifi-radio-energy-model-predictive-off.patch
+== link modules and scratch files
+== configure (optimized): aodv;applications;energy;flow-monitor;internet;mobility;network;propagation;wifi;tvqmaodv
+Warn about uninitialized values.
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Using default output directory /home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/build
+-- Performing Test GCC_WORKING_PEDANTIC_SEMICOLON
+-- Performing Test GCC_WORKING_PEDANTIC_SEMICOLON - Success
+-- CCache is enabled.
+-- [33mProceeding without cmake-format[0m
+-- Performing Test STACKTRACE_LIBRARY_ENABLED
+-- Performing Test STACKTRACE_LIBRARY_ENABLED - Success
+-- Performing Test STACKTRACE_LIBRARY_IS_LINKED
+-- Performing Test STACKTRACE_LIBRARY_IS_LINKED - Success
+-- Found Git: /usr/bin/git (found version "2.43.0") 
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- [33mPython: development libraries were not found[0m
+-- [33mBoost was not found[0m
+-- [33mdocs: doxygen documentation not enabled due to missing dependencies: doxygen dot dia[0m
+-- Failed to locate sphinx-build executable (missing: SPHINX_EXECUTABLE) 
+-- [33mdocs: sphinx documentation not enabled due to missing dependencies: Sphinx epstopdf pdflatex latexmk convert dvipng dia[0m
+-- Performing Test HAVE_UINT128_T
+-- Performing Test HAVE_UINT128_T - Failed
+-- Performing Test HAVE___UINT128_T
+-- Performing Test HAVE___UINT128_T - Success
+-- Looking for C++ include sys/types.h
+-- Looking for C++ include sys/types.h - found
+-- Looking for C++ include sys/stat.h
+-- Looking for C++ include sys/stat.h - found
+-- Looking for C++ include dirent.h
+-- Looking for C++ include dirent.h - found
+-- Looking for C++ include signal.h
+-- Looking for C++ include signal.h - found
+-- Looking for C++ include netpacket/packet.h
+-- Looking for C++ include netpacket/packet.h - found
+-- Looking for getenv
+-- Looking for getenv - found
+-- Processing src/aodv
+-- Processing src/applications
+-- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY
+-- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY - Success
+-- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY
+-- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY - Success
+-- Performing Test COMPILER_HAS_DEPRECATED_ATTR
+-- Performing Test COMPILER_HAS_DEPRECATED_ATTR - Success
+-- Processing src/energy
+-- Processing src/flow-monitor
+-- Processing src/internet
+-- Processing src/mobility
+-- Processing src/network
+-- Processing src/propagation
+-- Processing src/tvqmaodv
+-- Processing src/wifi
+-- Processing src/bridge
+-- Processing src/stats
+-- Processing src/core
+-- Looking for include files boost/units/quantity.hpp, boost/units/systems/si.hpp
+-- Looking for include files boost/units/quantity.hpp, boost/units/systems/si.hpp - not found
+-- Boost Units are an optional feature of length.cc.  Ubuntu ships it within the libboost-dev package.  You may need to clean up the CMake cache after installing it to pass this check.
+-- Processing src/traffic-control
+-- Processing src/internet-apps
+-- Processing src/spectrum
+-- Sionna supports requires extra dependencies: cppyy sionna.rt pybind11
+-- Processing src/antenna
+-- Performing Test HAVE_STD_BESSEL_FUNC
+-- Performing Test HAVE_STD_BESSEL_FUNC - Success
+-- Standard library Bessel function has been found
+-- Processing src/buildings
+-- ---- Summary of ns-3 settings:
+Build profile                 : optimized
+Build directory               : /home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/build
+Build with runtime asserts    : OFF (not requested)
+Build with runtime logging    : OFF (not requested)
+Build version embedding       : OFF (not requested)
+BRITE Integration             : [31mOFF (missing dependency)[0m
+DES Metrics event collection  : OFF (not requested)
+DPDK NetDevice                : OFF (not requested)
+Emulation FdNetDevice         : [31mOFF (missing dependency)[0m
+Examples                      : OFF (not requested)
+File descriptor NetDevice     : [31mOFF (missing dependency)[0m
+GNU Scientific Library (GSL)  : [31mOFF (GSL was not found)[0m
+GtkConfigStore                : [31mOFF (Harfbuzz is required by GTK3 and was not found)[0m
+LibXml2 support               : [31mOFF (LibXML2 was not found)[0m
+MPI Support                   : OFF (not requested)
+ns-3 Click Integration        : [31mOFF (missing dependency)[0m
+ns-3 OpenFlow Integration     : [31mOFF (missing dependency)[0m
+Netmap emulation FdNetDevice  : [31mOFF (missing dependency)[0m
+PyViz visualizer              : [31mOFF (Python Bindings are disabled)[0m
+Python Bindings               : OFF (not requested)
+SQLite support                : [31mOFF (missing dependency)[0m
+Eigen3 support                : [31mOFF (Eigen was not found)[0m
+Tap Bridge                    : [32mON[0m
+Tap FdNetDevice               : [31mOFF (missing dependency)[0m
+Tests                         : OFF (not requested)
+
+
+Modules configured to be built:
+antenna                   aodv                      applications              
+bridge                    buildings                 core                      
+energy                    flow-monitor              internet                  
+internet-apps             mobility                  network                   
+propagation               spectrum                  stats                     
+traffic-control           tvqmaodv                  wifi                      
+
+
+
+-- Configuring done (3.8s)
+-- Generating done (0.1s)
+-- Build files have been written to: /home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/cmake-cache
+Finished executing the following commands:
+mkdir cmake-cache
+/usr/bin/cmake -S /home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv -B /home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/cmake-cache -DCMAKE_BUILD_TYPE=release -DNS3_ASSERT=OFF -DNS3_LOG=OFF -DNS3_WARNINGS_AS_ERRORS=OFF -DNS3_NATIVE_OPTIMIZATIONS=ON -DNS3_EXAMPLES=OFF -DNS3_TESTS=OFF -DNS3_ENABLED_MODULES=aodv;applications;energy;flow-monitor;internet;mobility;network;propagation;wifi;tvqmaodv -G Ninja --warn-uninitialized
+== build (-j 8)
+[0/2] Re-checking globbed directories...
+[1/695] Building CXX object src/aodv/CMakeFiles/aodv.dir/model/aodv-dpd.cc.o
+[2/695] Building CXX object src/aodv/CMakeFiles/aodv.dir/helper/aodv-helper.cc.o
+[3/695] Building CXX object src/aodv/CMakeFiles/aodv.dir/model/aodv-id-cache.cc.o
+[4/695] Building CXX object src/aodv/CMakeFiles/aodv.dir/model/aodv-rqueue.cc.o
+[5/695] Building CXX object src/aodv/CMakeFiles/aodv.dir/model/aodv-packet.cc.o
+[6/695] Building CXX object src/aodv/CMakeFiles/aodv.dir/model/aodv-neighbor.cc.o
+[7/695] Building CXX object src/applications/CMakeFiles/applications.dir/helper/bulk-send-helper.cc.o
+[8/695] Building CXX object src/applications/CMakeFiles/applications.dir/helper/packet-sink-helper.cc.o
+[9/695] Building CXX object src/applications/CMakeFiles/applications.dir/helper/on-off-helper.cc.o
+[10/695] Building CXX object src/applications/CMakeFiles/applications.dir/helper/three-gpp-http-helper.cc.o
+[11/695] Building CXX object src/aodv/CMakeFiles/aodv.dir/model/aodv-rtable.cc.o
+[12/695] Building CXX object src/applications/CMakeFiles/applications.dir/helper/udp-client-server-helper.cc.o
+[13/695] Building CXX object src/applications/CMakeFiles/applications.dir/helper/udp-echo-helper.cc.o
+[14/695] Building CXX object src/applications/CMakeFiles/applications.dir/model/packet-loss-counter.cc.o
+[15/695] Building CXX object src/applications/CMakeFiles/applications.dir/model/seq-ts-echo-header.cc.o
+[16/695] Building CXX object src/applications/CMakeFiles/applications.dir/model/application-packet-probe.cc.o
+[17/695] Building CXX object src/applications/CMakeFiles/applications.dir/model/bulk-send-application.cc.o
+[18/695] Building CXX object src/aodv/CMakeFiles/aodv.dir/model/aodv-routing-protocol.cc.o
+[19/695] Building CXX object src/applications/CMakeFiles/applications.dir/model/seq-ts-header.cc.o
+[20/695] Building CXX object src/applications/CMakeFiles/applications.dir/model/rta-tig-mobile-gaming.cc.o
+[21/695] Building CXX object src/applications/CMakeFiles/applications.dir/model/onoff-application.cc.o
+[22/695] Building CXX object src/applications/CMakeFiles/applications.dir/model/seq-ts-size-header.cc.o
+[23/695] Building CXX object src/applications/CMakeFiles/applications.dir/model/packet-sink.cc.o
+[24/695] Building CXX object src/applications/CMakeFiles/applications.dir/model/three-gpp-http-header.cc.o
+[25/695] Building CXX object src/applications/CMakeFiles/applications.dir/model/sink-application.cc.o
+[26/695] Building CXX object src/applications/CMakeFiles/applications.dir/model/tgax-voip-traffic.cc.o
+[27/695] Building CXX object src/applications/CMakeFiles/applications.dir/model/source-application.cc.o
+[28/695] Building CXX object src/applications/CMakeFiles/applications.dir/model/tgax-virtual-desktop.cc.o
+[29/695] Building CXX object src/applications/CMakeFiles/applications.dir/model/tgax-video-traffic.cc.o
+[30/695] Building CXX object src/applications/CMakeFiles/applications.dir/model/three-gpp-http-variables.cc.o
+[31/695] Building CXX object src/applications/CMakeFiles/applications.dir/model/udp-client.cc.o
+[32/695] Building CXX object src/energy/CMakeFiles/energy.dir/helper/basic-energy-harvester-helper.cc.o
+[33/695] Building CXX object src/applications/CMakeFiles/applications.dir/model/three-gpp-http-client.cc.o
+[34/695] Building CXX object src/applications/CMakeFiles/applications.dir/model/udp-echo-client.cc.o
+[35/695] Building CXX object src/applications/CMakeFiles/applications.dir/model/udp-trace-client.cc.o
+[36/695] Building CXX object src/applications/CMakeFiles/applications.dir/model/udp-echo-server.cc.o
+[37/695] Building CXX object src/applications/CMakeFiles/applications.dir/model/udp-server.cc.o
+[38/695] Building CXX object src/energy/CMakeFiles/energy.dir/helper/basic-energy-source-helper.cc.o
+[39/695] Building CXX object src/applications/CMakeFiles/applications.dir/model/three-gpp-http-server.cc.o
+[40/695] Building CXX object src/energy/CMakeFiles/energy.dir/helper/energy-model-helper.cc.o
+[41/695] Building CXX object src/energy/CMakeFiles/energy.dir/helper/energy-harvester-helper.cc.o
+[42/695] Building CXX object src/energy/CMakeFiles/energy.dir/helper/energy-harvester-container.cc.o
+[43/695] Building CXX object src/energy/CMakeFiles/energy.dir/helper/energy-source-container.cc.o
+[44/695] Building CXX object src/energy/CMakeFiles/energy.dir/helper/generic-battery-model-helper.cc.o
+[45/695] Building CXX object src/energy/CMakeFiles/energy.dir/helper/li-ion-energy-source-helper.cc.o
+[46/695] Building CXX object src/energy/CMakeFiles/energy.dir/helper/rv-battery-model-helper.cc.o
+[47/695] Building CXX object src/energy/CMakeFiles/energy.dir/model/device-energy-model-container.cc.o
+[48/695] Building CXX object src/energy/CMakeFiles/energy.dir/model/device-energy-model.cc.o
+[49/695] Building CXX object src/energy/CMakeFiles/energy.dir/model/energy-harvester.cc.o
+[50/695] Building CXX object src/energy/CMakeFiles/energy.dir/model/energy-source.cc.o
+[51/695] Building CXX object src/flow-monitor/CMakeFiles/flow-monitor.dir/model/flow-classifier.cc.o
+[52/695] Building CXX object src/energy/CMakeFiles/energy.dir/model/basic-energy-harvester.cc.o
+[53/695] Building CXX object src/energy/CMakeFiles/energy.dir/model/basic-energy-source.cc.o
+[54/695] Building CXX object src/flow-monitor/CMakeFiles/flow-monitor.dir/helper/flow-monitor-helper.cc.o
+[55/695] Building CXX object src/energy/CMakeFiles/energy.dir/model/simple-device-energy-model.cc.o
+[56/695] Building CXX object src/energy/CMakeFiles/energy.dir/model/generic-battery-model.cc.o
+[57/695] Building CXX object src/flow-monitor/CMakeFiles/flow-monitor.dir/model/flow-probe.cc.o
+[58/695] Building CXX object src/flow-monitor/CMakeFiles/flow-monitor.dir/model/flow-monitor.cc.o
+[59/695] Building CXX object src/flow-monitor/CMakeFiles/flow-monitor.dir/model/ipv4-flow-classifier.cc.o
+[60/695] Building CXX object src/energy/CMakeFiles/energy.dir/model/rv-battery-model.cc.o
+[61/695] Building CXX object src/flow-monitor/CMakeFiles/flow-monitor.dir/model/ipv6-flow-classifier.cc.o
+[62/695] Building CXX object src/internet/CMakeFiles/internet.dir/helper/ipv4-address-helper.cc.o
+[63/695] Building CXX object src/internet/CMakeFiles/internet.dir/helper/ipv4-global-routing-helper.cc.o
+[64/695] Building CXX object src/flow-monitor/CMakeFiles/flow-monitor.dir/model/ipv4-flow-probe.cc.o
+[65/695] Building CXX object src/internet/CMakeFiles/internet.dir/helper/internet-trace-helper.cc.o
+[66/695] Building CXX object src/internet/CMakeFiles/internet.dir/helper/ipv6-global-routing-helper.cc.o
+[67/695] Building CXX object src/flow-monitor/CMakeFiles/flow-monitor.dir/model/ipv6-flow-probe.cc.o
+[68/695] Building CXX object src/internet/CMakeFiles/internet.dir/helper/ipv4-interface-container.cc.o
+[69/695] Building CXX object src/internet/CMakeFiles/internet.dir/helper/ipv4-list-routing-helper.cc.o
+[70/695] Building CXX object src/internet/CMakeFiles/internet.dir/helper/ipv4-routing-helper.cc.o
+[71/695] Building CXX object src/internet/CMakeFiles/internet.dir/helper/ipv4-static-routing-helper.cc.o
+[72/695] Building CXX object src/internet/CMakeFiles/internet.dir/helper/ipv6-list-routing-helper.cc.o
+[73/695] Building CXX object src/internet/CMakeFiles/internet.dir/helper/ipv6-interface-container.cc.o
+[74/695] Building CXX object src/internet/CMakeFiles/internet.dir/helper/ipv6-address-helper.cc.o
+[75/695] Building CXX object src/internet/CMakeFiles/internet.dir/helper/ipv6-routing-helper.cc.o
+[76/695] Building CXX object src/internet/CMakeFiles/internet.dir/helper/ipv6-static-routing-helper.cc.o
+[77/695] Building CXX object src/internet/CMakeFiles/internet.dir/helper/internet-stack-helper.cc.o
+[78/695] Building CXX object src/internet/CMakeFiles/internet.dir/helper/rip-helper.cc.o
+[79/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/arp-header.cc.o
+[80/695] Building CXX object src/internet/CMakeFiles/internet.dir/helper/ripng-helper.cc.o
+[81/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/arp-queue-disc-item.cc.o
+[82/695] Building CXX object src/internet/CMakeFiles/internet.dir/helper/neighbor-cache-helper.cc.o
+[83/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/arp-cache.cc.o
+[84/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/candidate-queue.cc.o
+[85/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/global-route-manager.cc.o
+[86/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/arp-l3-protocol.cc.o
+[87/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/icmpv4-l4-protocol.cc.o
+[88/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/icmpv4.cc.o
+[89/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ip-l4-protocol.cc.o
+[90/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/global-route-manager-impl.cc.o
+[91/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/global-router-interface.cc.o
+[92/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/icmpv6-header.cc.o
+[93/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv4-address-generator.cc.o
+[94/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv4-end-point-demux.cc.o
+[95/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv4-interface-address.cc.o
+[96/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv4-end-point.cc.o
+[97/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv4-header.cc.o
+[98/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv4-packet-info-tag.cc.o
+[99/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv4-packet-filter.cc.o
+[100/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv4-list-routing.cc.o
+[101/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/global-routing.cc.o
+[102/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/icmpv6-l4-protocol.cc.o
+[103/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv4-raw-socket-factory.cc.o
+[104/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv4-queue-disc-item.cc.o
+[105/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv4-interface.cc.o
+[106/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv4-raw-socket-factory-impl.cc.o
+[107/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv4-routing-table-entry.cc.o
+[108/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv4-raw-socket-impl.cc.o
+[109/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv4-routing-protocol.cc.o
+[110/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv4-route.cc.o
+[111/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv4-packet-probe.cc.o
+[112/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv4.cc.o
+[113/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv4-static-routing.cc.o
+[114/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv6-address-generator.cc.o
+[115/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv6-autoconfigured-prefix.cc.o
+[116/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv6-end-point-demux.cc.o
+[117/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv6-end-point.cc.o
+[118/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv6-interface-address.cc.o
+[119/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv6-header.cc.o
+[120/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv6-extension-demux.cc.o
+[121/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv6-extension-header.cc.o
+[122/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv4-l3-protocol.cc.o
+[123/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv6-extension.cc.o
+[124/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv6-option-demux.cc.o
+[125/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv6-option-header.cc.o
+[126/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv6-option.cc.o
+[127/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv6-list-routing.cc.o
+[128/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv6-interface.cc.o
+[129/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv6-packet-filter.cc.o
+[130/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv6-packet-info-tag.cc.o
+[131/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv6-pmtu-cache.cc.o
+[132/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv6-queue-disc-item.cc.o
+[133/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv6-raw-socket-factory-impl.cc.o
+[134/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv6-raw-socket-factory.cc.o
+[135/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv6-route.cc.o
+[136/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv6-routing-table-entry.cc.o
+[137/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv6-routing-protocol.cc.o
+[138/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv6-raw-socket-impl.cc.o
+[139/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv6-packet-probe.cc.o
+[140/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv6-static-routing.cc.o
+[141/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv6.cc.o
+[142/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/loopback-net-device.cc.o
+[143/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/rip-header.cc.o
+[144/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ndisc-cache.cc.o
+[145/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ripng-header.cc.o
+[146/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ipv6-l3-protocol.cc.o
+[147/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/rtt-estimator.cc.o
+[148/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/tcp-congestion-ops.cc.o
+[149/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/tcp-bic.cc.o
+[150/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/rip.cc.o
+[151/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/tcp-header.cc.o
+[152/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/ripng.cc.o
+[153/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/tcp-cubic.cc.o
+[154/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/tcp-bbr.cc.o
+[155/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/tcp-highspeed.cc.o
+[156/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/tcp-htcp.cc.o
+[157/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/tcp-dctcp.cc.o
+[158/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/tcp-linux-reno.cc.o
+[159/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/tcp-illinois.cc.o
+[160/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/tcp-lp.cc.o
+[161/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/tcp-option-rfc793.cc.o
+[162/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/tcp-ledbat.cc.o
+[163/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/tcp-hybla.cc.o
+[164/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/tcp-option-sack-permitted.cc.o
+[165/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/tcp-option-sack.cc.o
+[166/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/tcp-option-ts.cc.o
+[167/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/tcp-option-winscale.cc.o
+[168/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/tcp-option.cc.o
+[169/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/tcp-prr-recovery.cc.o
+[170/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/tcp-l4-protocol.cc.o
+[171/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/tcp-recovery-ops.cc.o
+[172/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/tcp-scalable.cc.o
+[173/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/tcp-socket-factory-impl.cc.o
+[174/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/tcp-socket-factory.cc.o
+[175/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/tcp-rate-ops.cc.o
+[176/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/tcp-socket.cc.o
+[177/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/tcp-tx-item.cc.o
+[178/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/tcp-rx-buffer.cc.o
+[179/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/tcp-veno.cc.o
+[180/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/tcp-vegas.cc.o
+[181/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/tcp-yeah.cc.o
+[182/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/tcp-tx-buffer.cc.o
+[183/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/udp-header.cc.o
+[184/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/tcp-socket-state.cc.o
+[185/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/tcp-westwood-plus.cc.o
+[186/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/udp-socket-factory.cc.o
+[187/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/udp-socket-factory-impl.cc.o
+[188/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/udp-socket.cc.o
+[189/695] Building CXX object src/mobility/CMakeFiles/mobility.dir/helper/leo-orbit-node-helper.cc.o
+[190/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/udp-l4-protocol.cc.o
+[191/695] Building CXX object src/mobility/CMakeFiles/mobility.dir/helper/group-mobility-helper.cc.o
+[192/695] Building CXX object src/mobility/CMakeFiles/mobility.dir/helper/mobility-helper.cc.o
+[193/695] Building CXX object src/mobility/CMakeFiles/mobility.dir/model/constant-acceleration-mobility-model.cc.o
+[194/695] Building CXX object src/mobility/CMakeFiles/mobility.dir/model/box.cc.o
+[195/695] Building CXX object src/mobility/CMakeFiles/mobility.dir/model/constant-position-mobility-model.cc.o
+[196/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/udp-socket-impl.cc.o
+[197/695] Building CXX object src/mobility/CMakeFiles/mobility.dir/model/constant-velocity-helper.cc.o
+[198/695] Building CXX object src/mobility/CMakeFiles/mobility.dir/model/constant-velocity-mobility-model.cc.o
+[199/695] Building CXX object src/mobility/CMakeFiles/mobility.dir/model/geocentric-constant-position-mobility-model.cc.o
+[200/695] Building CXX object src/mobility/CMakeFiles/mobility.dir/model/geocentric-ecef-mobility-model.cc.o
+[201/695] Building CXX object src/mobility/CMakeFiles/mobility.dir/helper/ns2-mobility-helper.cc.o
+[202/695] Building CXX object src/mobility/CMakeFiles/mobility.dir/model/gauss-markov-mobility-model.cc.o
+[203/695] Building CXX object src/mobility/CMakeFiles/mobility.dir/model/leo-orbital-shell.cc.o
+[204/695] Building CXX object src/mobility/CMakeFiles/mobility.dir/model/geographic-positions.cc.o
+[205/695] Building CXX object src/mobility/CMakeFiles/mobility.dir/model/leo-circular-orbit-position-allocator.cc.o
+[206/695] Building CXX object src/mobility/CMakeFiles/mobility.dir/model/leo-circular-orbit-mobility-model.cc.o
+[207/695] Building CXX object src/mobility/CMakeFiles/mobility.dir/model/hierarchical-mobility-model.cc.o
+[208/695] Building CXX object src/mobility/CMakeFiles/mobility.dir/model/random-direction-2d-mobility-model.cc.o
+[209/695] Building CXX object src/mobility/CMakeFiles/mobility.dir/model/mobility-model.cc.o
+[210/695] Building CXX object src/mobility/CMakeFiles/mobility.dir/model/rectangle.cc.o
+[211/695] Building CXX object src/mobility/CMakeFiles/mobility.dir/model/random-waypoint-mobility-model.cc.o
+[212/695] Building CXX object src/mobility/CMakeFiles/mobility.dir/model/position-allocator.cc.o
+[213/695] Building CXX object src/mobility/CMakeFiles/mobility.dir/model/random-walk-2d-mobility-model.cc.o
+[214/695] Building CXX object src/mobility/CMakeFiles/mobility.dir/model/steady-state-random-waypoint-mobility-model.cc.o
+[215/695] Building CXX object src/network/CMakeFiles/network.dir/helper/application-container.cc.o
+[216/695] Building CXX object src/mobility/CMakeFiles/mobility.dir/model/waypoint.cc.o
+[217/695] Building CXX object src/network/CMakeFiles/network.dir/helper/delay-jitter-estimation.cc.o
+[218/695] Building CXX object src/mobility/CMakeFiles/mobility.dir/model/waypoint-mobility-model.cc.o
+[219/695] Building CXX object src/internet/CMakeFiles/internet.dir/model/tcp-socket-base.cc.o
+[220/695] Building CXX object src/network/CMakeFiles/network.dir/helper/application-helper.cc.o
+[221/695] Building CXX object src/network/CMakeFiles/network.dir/helper/net-device-container.cc.o
+[222/695] Building CXX object src/network/CMakeFiles/network.dir/helper/node-container.cc.o
+[223/695] Building CXX object src/network/CMakeFiles/network.dir/helper/packet-socket-helper.cc.o
+[224/695] Building CXX object src/network/CMakeFiles/network.dir/model/buffer.cc.o
+[225/695] Building CXX object src/network/CMakeFiles/network.dir/model/application.cc.o
+[226/695] Building CXX object src/network/CMakeFiles/network.dir/model/address.cc.o
+[227/695] Building CXX object src/network/CMakeFiles/network.dir/model/byte-tag-list.cc.o
+[228/695] Building CXX object src/network/CMakeFiles/network.dir/model/channel-list.cc.o
+[229/695] Building CXX object src/network/CMakeFiles/network.dir/helper/simple-net-device-helper.cc.o
+[230/695] Building CXX object src/network/CMakeFiles/network.dir/model/channel.cc.o
+[231/695] Building CXX object src/network/CMakeFiles/network.dir/helper/trace-helper.cc.o
+[232/695] Building CXX object src/network/CMakeFiles/network.dir/model/chunk.cc.o
+[233/695] Building CXX object src/network/CMakeFiles/network.dir/model/header.cc.o
+[234/695] Building CXX object src/network/CMakeFiles/network.dir/model/net-device.cc.o
+[235/695] Building CXX object src/network/CMakeFiles/network.dir/model/nix-vector.cc.o
+[236/695] Building CXX object src/network/CMakeFiles/network.dir/model/packet-tag-list.cc.o
+[237/695] Building CXX object src/network/CMakeFiles/network.dir/model/node-list.cc.o
+[238/695] Building CXX object src/network/CMakeFiles/network.dir/model/socket-factory.cc.o
+[239/695] Building CXX object src/network/CMakeFiles/network.dir/model/packet-metadata.cc.o
+[240/695] Building CXX object src/network/CMakeFiles/network.dir/model/packet.cc.o
+[241/695] Building CXX object src/network/CMakeFiles/network.dir/model/tag-buffer.cc.o
+[242/695] Building CXX object src/network/CMakeFiles/network.dir/model/tag.cc.o
+[243/695] Building CXX object src/network/CMakeFiles/network.dir/utils/crc32.cc.o
+[244/695] Building CXX object src/network/CMakeFiles/network.dir/utils/address-utils.cc.o
+[245/695] Building CXX object src/network/CMakeFiles/network.dir/model/socket.cc.o
+[246/695] Building CXX object src/network/CMakeFiles/network.dir/model/trailer.cc.o
+[247/695] Building CXX object src/network/CMakeFiles/network.dir/utils/bit-deserializer.cc.o
+[248/695] Building CXX object src/network/CMakeFiles/network.dir/utils/bit-serializer.cc.o
+[249/695] Building CXX object src/network/CMakeFiles/network.dir/model/node.cc.o
+[250/695] Building CXX object src/network/CMakeFiles/network.dir/utils/data-rate.cc.o
+[251/695] Building CXX object src/network/CMakeFiles/network.dir/utils/flow-id-tag.cc.o
+[252/695] Building CXX object src/network/CMakeFiles/network.dir/utils/drop-tail-queue.cc.o
+[253/695] Building CXX object src/network/CMakeFiles/network.dir/utils/error-channel.cc.o
+[254/695] Building CXX object src/network/CMakeFiles/network.dir/utils/ethernet-trailer.cc.o
+[255/695] Building CXX object src/network/CMakeFiles/network.dir/utils/ethernet-header.cc.o
+[256/695] Building CXX object src/network/CMakeFiles/network.dir/utils/inet-socket-address.cc.o
+[257/695] Building CXX object src/network/CMakeFiles/network.dir/utils/dynamic-queue-limits.cc.o
+[258/695] Building CXX object src/network/CMakeFiles/network.dir/utils/inet6-socket-address.cc.o
+[259/695] Building CXX object src/network/CMakeFiles/network.dir/utils/error-model.cc.o
+[260/695] Building CXX object src/network/CMakeFiles/network.dir/utils/llc-snap-header.cc.o
+[261/695] Building CXX object src/network/CMakeFiles/network.dir/utils/ipv4-address.cc.o
+[262/695] Building CXX object src/network/CMakeFiles/network.dir/utils/mac16-address.cc.o
+[263/695] Building CXX object src/network/CMakeFiles/network.dir/utils/ipv6-address.cc.o
+[264/695] Building CXX object src/network/CMakeFiles/network.dir/utils/mac8-address.cc.o
+[265/695] Building CXX object src/network/CMakeFiles/network.dir/utils/mac48-address.cc.o
+[266/695] Building CXX object src/network/CMakeFiles/network.dir/utils/mac64-address.cc.o
+[267/695] Building CXX object src/network/CMakeFiles/network.dir/utils/net-device-queue-interface.cc.o
+[268/695] Building CXX object src/network/CMakeFiles/network.dir/utils/output-stream-wrapper.cc.o
+[269/695] Building CXX object src/network/CMakeFiles/network.dir/utils/packet-burst.cc.o
+[270/695] Building CXX object src/network/CMakeFiles/network.dir/utils/packet-data-calculators.cc.o
+[271/695] Building CXX object src/network/CMakeFiles/network.dir/utils/packet-socket-address.cc.o
+[272/695] Building CXX object src/network/CMakeFiles/network.dir/utils/packet-socket-factory.cc.o
+[273/695] Building CXX object src/network/CMakeFiles/network.dir/utils/packet-socket-client.cc.o
+[274/695] Building CXX object src/network/CMakeFiles/network.dir/utils/pcap-file-wrapper.cc.o
+[275/695] Building CXX object src/network/CMakeFiles/network.dir/utils/packet-probe.cc.o
+[276/695] Building CXX object src/network/CMakeFiles/network.dir/utils/pcap-file.cc.o
+[277/695] Building CXX object src/network/CMakeFiles/network.dir/utils/packet-socket-server.cc.o
+[278/695] Building CXX object src/network/CMakeFiles/network.dir/utils/queue-item.cc.o
+[279/695] Building CXX object src/network/CMakeFiles/network.dir/utils/queue-limits.cc.o
+[280/695] Building CXX object src/network/CMakeFiles/network.dir/utils/packetbb.cc.o
+[281/695] Building CXX object src/network/CMakeFiles/network.dir/utils/queue-size.cc.o
+[282/695] Building CXX object src/network/CMakeFiles/network.dir/utils/packet-socket.cc.o
+[283/695] Building CXX object src/network/CMakeFiles/network.dir/utils/sll-header.cc.o
+[284/695] Building CXX object src/network/CMakeFiles/network.dir/utils/radiotap-header.cc.o
+[285/695] Building CXX object src/network/CMakeFiles/network.dir/utils/timestamp-tag.cc.o
+[286/695] Building CXX object src/network/CMakeFiles/network.dir/utils/simple-channel.cc.o
+[287/695] Building CXX object src/propagation/CMakeFiles/propagation.dir/model/itu-r-1411-los-propagation-loss-model.cc.o
+[288/695] Building CXX object src/propagation/CMakeFiles/propagation.dir/model/cost231-propagation-loss-model.cc.o
+[289/695] Building CXX object src/network/CMakeFiles/network.dir/utils/simple-net-device.cc.o
+[290/695] Building CXX object src/network/CMakeFiles/network.dir/utils/queue.cc.o
+[291/695] Building CXX object src/propagation/CMakeFiles/propagation.dir/model/jakes-process.cc.o
+[292/695] Building CXX object src/propagation/CMakeFiles/propagation.dir/model/channel-condition-model.cc.o
+[293/695] Building CXX object src/propagation/CMakeFiles/propagation.dir/model/itu-r-1411-nlos-over-rooftop-propagation-loss-model.cc.o
+[294/695] Building CXX object src/propagation/CMakeFiles/propagation.dir/model/kun-2600-mhz-propagation-loss-model.cc.o
+[295/695] Building CXX object src/propagation/CMakeFiles/propagation.dir/model/jakes-propagation-loss-model.cc.o
+[296/695] Building CXX object src/tvqmaodv/CMakeFiles/tvqmaodv.dir/helper/tvqmaodv-helper.cc.o
+FAILED: src/tvqmaodv/CMakeFiles/tvqmaodv.dir/helper/tvqmaodv-helper.cc.o 
+/usr/bin/ccache /usr/bin/c++ -DNS3_BUILD_PROFILE_OPTIMIZED -DPROJECT_SOURCE_PATH=\"/home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv\" -DSTACKTRACE_LIBRARY_IS_LINKED=1 -D__LINUX__ -Dtvqmaodv_EXPORTS -I/home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/build/include -O3 -DNDEBUG -std=c++23 -fPIC   -fno-semantic-interposition -fdiagnostics-color=always -Wall -Wpedantic -march=native -mtune=native -MD -MT src/tvqmaodv/CMakeFiles/tvqmaodv.dir/helper/tvqmaodv-helper.cc.o -MF src/tvqmaodv/CMakeFiles/tvqmaodv.dir/helper/tvqmaodv-helper.cc.o.d -o src/tvqmaodv/CMakeFiles/tvqmaodv.dir/helper/tvqmaodv-helper.cc.o -c /home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/src/tvqmaodv/helper/tvqmaodv-helper.cc
+/home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/src/tvqmaodv/helper/tvqmaodv-helper.cc:11:10: fatal error: ns3/aomdv-routing-protocol.h: No such file or directory
+   11 | #include "ns3/aomdv-routing-protocol.h"
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+compilation terminated.
+[297/695] Building CXX object src/propagation/CMakeFiles/propagation.dir/model/propagation-delay-model.cc.o
+[298/695] Building CXX object src/propagation/CMakeFiles/propagation.dir/model/okumura-hata-propagation-loss-model.cc.o
+[299/695] Building CXX object src/propagation/CMakeFiles/propagation.dir/model/probabilistic-v2v-channel-condition-model.cc.o
+[300/695] Building CXX object src/propagation/CMakeFiles/propagation.dir/model/three-gpp-v2v-propagation-loss-model.cc.o
+[301/695] Building CXX object src/propagation/CMakeFiles/propagation.dir/model/propagation-loss-model.cc.o
+[302/695] Building CXX object src/propagation/CMakeFiles/propagation.dir/model/three-gpp-propagation-loss-model.cc.o
+ninja: build stopped: subcommand failed.
+Finished executing the following commands:
+/usr/bin/cmake --build /home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/cmake-cache -j 7 --target scratch_tvqmaodv-sim
+BUILD FAILED
+== end 2026-12-29 09:25:41, exit code 2
+archive: /home/thayhiendaytoan/tvqmaodv-check-20261229-0923.tgz (8.0K)
+== stage check, start 2026-12-29 09:26:34, host ns3-uav.us-central1-a.c.project-47721289-7bdf-497d-8e8.internal, user thayhiendaytoan, 8 CPU
+== repo commit f80aad7 Workflow: deploy key for read-only access from the VM
+== link modules and scratch files
+== build (-j 8)
+[0/2] Re-checking globbed directories...
+[1/394] Building CXX object src/tvqmaodv/CMakeFiles/tvqmaodv.dir/helper/tvqmaodv-helper.cc.o
+FAILED: src/tvqmaodv/CMakeFiles/tvqmaodv.dir/helper/tvqmaodv-helper.cc.o 
+/usr/bin/ccache /usr/bin/c++ -DNS3_BUILD_PROFILE_OPTIMIZED -DPROJECT_SOURCE_PATH=\"/home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv\" -DSTACKTRACE_LIBRARY_IS_LINKED=1 -D__LINUX__ -Dtvqmaodv_EXPORTS -I/home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/build/include -O3 -DNDEBUG -std=c++23 -fPIC   -fno-semantic-interposition -fdiagnostics-color=always -Wall -Wpedantic -march=native -mtune=native -MD -MT src/tvqmaodv/CMakeFiles/tvqmaodv.dir/helper/tvqmaodv-helper.cc.o -MF src/tvqmaodv/CMakeFiles/tvqmaodv.dir/helper/tvqmaodv-helper.cc.o.d -o src/tvqmaodv/CMakeFiles/tvqmaodv.dir/helper/tvqmaodv-helper.cc.o -c /home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/src/tvqmaodv/helper/tvqmaodv-helper.cc
+/home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/src/tvqmaodv/helper/tvqmaodv-helper.cc:11:10: fatal error: ns3/aomdv-routing-protocol.h: No such file or directory
+   11 | #include "ns3/aomdv-routing-protocol.h"
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+compilation terminated.
+[2/394] Building CXX object src/tvqmaodv/CMakeFiles/tvqmaodv.dir/model/tvqmaodv-dpd.cc.o
+[3/394] Building CXX object src/tvqmaodv/CMakeFiles/tvqmaodv.dir/model/tvqmaodv-packet.cc.o
+[4/394] Building CXX object src/tvqmaodv/CMakeFiles/tvqmaodv.dir/model/tvqmaodv-id-cache.cc.o
+[5/394] Building CXX object src/tvqmaodv/CMakeFiles/tvqmaodv.dir/model/tvqmaodv-rqueue.cc.o
+[6/394] Building CXX object src/tvqmaodv/CMakeFiles/tvqmaodv.dir/model/tvqmaodv-neighbor.cc.o
+[7/394] Building CXX object src/tvqmaodv/CMakeFiles/tvqmaodv.dir/model/tvqmaodv-routing-protocol.cc.o
+ninja: build stopped: subcommand failed.
+Finished executing the following commands:
+/usr/bin/cmake --build /home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/cmake-cache -j 7 --target scratch_tvqmaodv-sim
+BUILD FAILED
+== end 2026-12-29 09:26:42, exit code 2
+archive: /home/thayhiendaytoan/tvqmaodv-check-20261229-0926.tgz (8.0K)
+== stage check, start 2026-12-29 09:35:07, host ns3-uav.us-central1-a.c.project-47721289-7bdf-497d-8e8.internal, user thayhiendaytoan, 8 CPU
+== repo commit a209a78 Fix the helper include of the routing protocol header; explicit construction of the attribute list
+== link modules and scratch files
+== build (-j 8)
+[0/2] Re-checking globbed directories...
+[1/388] Building CXX object src/tvqmaodv/CMakeFiles/tvqmaodv.dir/helper/tvqmaodv-helper.cc.o
+[2/388] Building CXX object src/tvqmaodv/CMakeFiles/tvqmaodv.dir/model/tvqmaodv-rtable.cc.o
+[3/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/helper/spectrum-wifi-helper.cc.o
+[4/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/helper/athstats-helper.cc.o
+[5/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/helper/wifi-mac-helper.cc.o
+[6/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/helper/wifi-radio-energy-model-helper.cc.o
+[7/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/helper/yans-wifi-helper.cc.o
+[8/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/helper/wifi-co-trace-helper.cc.o
+[9/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/addba-extension.cc.o
+[10/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/ampdu-subframe-header.cc.o
+[11/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/adhoc-wifi-mac.cc.o
+[12/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/ampdu-tag.cc.o
+[13/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/amsdu-subframe-header.cc.o
+[14/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/block-ack-agreement.cc.o
+[15/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/block-ack-type.cc.o
+[16/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/helper/wifi-helper.cc.o
+[17/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/helper/wifi-static-setup-helper.cc.o
+[18/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/capability-information.cc.o
+[19/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/block-ack-window.cc.o
+[20/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/helper/wifi-tx-stats-helper.cc.o
+[21/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/edca-parameter-set.cc.o
+[22/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/block-ack-manager.cc.o
+[23/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/helper/wifi-phy-rx-trace-helper.cc.o
+[24/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/default-power-save-manager.cc.o
+[25/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/ctrl-headers.cc.o
+[26/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/eht/common-info-basic-mle.cc.o
+[27/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/eht/common-info-probe-req-mle.cc.o
+[28/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/eht/advanced-ap-emlsr-manager.cc.o
+[29/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/eht/ap-emlsr-manager.cc.o
+[30/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/channel-access-manager.cc.o
+[31/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/eht/default-ap-emlsr-manager.cc.o
+[32/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/eht/eht-operation.cc.o
+[33/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/eht/eht-capabilities.cc.o
+[34/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/eht/advanced-emlsr-manager.cc.o
+[35/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/eht/tid-to-link-mapping-element.cc.o
+[36/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/eht/eht-configuration.cc.o
+[37/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/eht/default-emlsr-manager.cc.o
+[38/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/eht/eht-ppdu.cc.o
+[39/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/eht/eht-phy.cc.o
+[40/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/ap-wifi-mac.cc.o
+[41/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/error-rate-model.cc.o
+[42/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/eht/eht-frame-exchange-manager.cc.o
+[43/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/extended-capabilities.cc.o
+[44/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/frame-capture-model.cc.o
+[45/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/gcr-group-address.cc.o
+[46/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/eht/eht-ru.cc.o
+[47/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/eht/multi-link-element.cc.o
+[48/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/he/he-6ghz-band-capabilities.cc.o
+[49/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/fcfs-wifi-queue-scheduler.cc.o
+[50/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/he/he-capabilities.cc.o
+[51/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/gcr-manager.cc.o
+[52/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/he/he-operation.cc.o
+[53/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/he/he-configuration.cc.o
+[54/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/he/constant-obss-pd-algorithm.cc.o
+[55/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/eht/emlsr-manager.cc.o
+[56/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/he/mu-edca-parameter-set.cc.o
+[57/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/he/mu-snr-tag.cc.o
+[58/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/frame-exchange-manager.cc.o
+[59/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/he/he-ru.cc.o
+[60/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/he/he-ppdu.cc.o
+[61/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/ht/ht-capabilities.cc.o
+[62/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/ht/ht-configuration.cc.o
+[63/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/he/obss-pd-algorithm.cc.o
+[64/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/ht/ht-operation.cc.o
+[65/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/he/he-phy.cc.o
+[66/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/he/multi-user-scheduler.cc.o
+[67/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/he/rr-multi-user-scheduler.cc.o
+[68/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/ht/ht-ppdu.cc.o
+[69/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/he/he-frame-exchange-manager.cc.o
+[70/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/mac-rx-middle.cc.o
+[71/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/mac-tx-middle.cc.o
+[72/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/ht/ht-phy.cc.o
+[73/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/mgt-action-headers.cc.o
+[74/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/interference-helper.cc.o
+[75/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/nist-error-rate-model.cc.o
+[76/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/non-ht/dsss-error-rate-model.cc.o
+[77/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/mpdu-aggregator.cc.o
+[78/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/non-ht/dsss-parameter-set.cc.o
+[79/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/ht/ht-frame-exchange-manager.cc.o
+[80/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/msdu-aggregator.cc.o
+[81/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/non-ht/dsss-ppdu.cc.o
+[82/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/non-ht/erp-information.cc.o
+[83/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/non-ht/erp-ofdm-ppdu.cc.o
+[84/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/non-inheritance.cc.o
+[85/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/non-ht/ofdm-ppdu.cc.o
+[86/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/non-ht/dsss-phy.cc.o
+[87/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/originator-block-ack-agreement.cc.o
+[88/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/preamble-detection-model.cc.o
+[89/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/mgt-headers.cc.o
+[90/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/non-ht/erp-ofdm-phy.cc.o
+[91/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/non-ht/ofdm-phy.cc.o
+[92/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/qos-utils.cc.o
+[93/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/rate-control/aarfcd-wifi-manager.cc.o
+[94/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/rate-control/aarf-wifi-manager.cc.o
+[95/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/phy-entity.cc.o
+[96/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/qos-frame-exchange-manager.cc.o
+[97/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/power-save-manager.cc.o
+[98/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/rate-control/amrr-wifi-manager.cc.o
+[99/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/qos-txop.cc.o
+[100/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/rate-control/constant-rate-wifi-manager.cc.o
+[101/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/rate-control/cara-wifi-manager.cc.o
+[102/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/rate-control/arf-wifi-manager.cc.o
+[103/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/rate-control/aparf-wifi-manager.cc.o
+[104/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/rate-control/ideal-wifi-manager.cc.o
+[105/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/rate-control/onoe-wifi-manager.cc.o
+[106/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/rate-control/parf-wifi-manager.cc.o
+[107/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/recipient-block-ack-agreement.cc.o
+[108/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/rate-control/rrpaa-wifi-manager.cc.o
+[109/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/rate-control/minstrel-wifi-manager.cc.o
+[110/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/reference/error-rate-tables.cc.o
+[111/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/rate-control/rraa-wifi-manager.cc.o
+[112/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/rate-control/minstrel-ht-wifi-manager.cc.o
+[113/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/snr-tag.cc.o
+[114/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/reduced-neighbor-report.cc.o
+[115/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/simple-frame-capture-model.cc.o
+[116/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/status-code.cc.o
+[117/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/ssid.cc.o
+[118/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/rate-control/thompson-sampling-wifi-manager.cc.o
+[119/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/supported-rates.cc.o
+[120/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/threshold-preamble-detection-model.cc.o
+[121/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/tim.cc.o
+[122/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/table-based-error-rate-model.cc.o
+[123/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/vht/vht-capabilities.cc.o
+[124/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/spectrum-wifi-phy.cc.o
+[125/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/rr-wifi-queue-scheduler.cc.o
+[126/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/vht/vht-configuration.cc.o
+[127/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/vht/vht-operation.cc.o
+[128/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/vht/vht-frame-exchange-manager.cc.o
+[129/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/vht/vht-ppdu.cc.o
+[130/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/wifi-ack-manager.cc.o
+[131/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/wifi-acknowledgment.cc.o
+[132/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/wifi-bandwidth-filter.cc.o
+[133/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/txop.cc.o
+[134/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/vht/vht-phy.cc.o
+[135/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/wifi-information-element.cc.o
+[136/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/wifi-default-gcr-manager.cc.o
+[137/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/wifi-assoc-manager.cc.o
+[138/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/wifi-default-assoc-manager.cc.o
+[139/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/wifi-mac-header.cc.o
+[140/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/wifi-mac-queue-elem.cc.o
+[141/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/wifi-mac-queue-container.cc.o
+[142/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/wifi-default-protection-manager.cc.o
+[143/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/wifi-default-ack-manager.cc.o
+[144/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/wifi-mac-trailer.cc.o
+[145/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/wifi-mac-queue-scheduler.cc.o
+[146/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/sta-wifi-mac.cc.o
+[147/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/wifi-mode.cc.o
+[148/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/wifi-ns3-constants.cc.o
+[149/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/wifi-mpdu.cc.o
+[150/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/wifi-mac-queue.cc.o
+[151/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/wifi-mac-queue-scheduler-impl.cc.o
+[152/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/wifi-phy-common.cc.o
+[153/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/wifi-phy-operating-channel.cc.o
+[154/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/wifi-net-device.cc.o
+[155/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/wifi-ppdu.cc.o
+[156/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/wifi-protection-manager.cc.o
+[157/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/wifi-protection.cc.o
+[158/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/wifi-psdu.cc.o
+[159/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/wifi-remote-station-info.cc.o
+[160/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/wifi-phy-state-helper.cc.o
+[161/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/wifi-ru.cc.o
+[162/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/wifi-spectrum-signal-parameters.cc.o
+[163/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/wifi-radio-energy-model.cc.o
+[164/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/wifi-standards.cc.o
+[165/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/wifi-spectrum-phy-interface.cc.o
+[166/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/wifi-tx-current-model.cc.o
+[167/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/wifi-tx-timer.cc.o
+[168/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/wifi-tx-parameters.cc.o
+[169/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/wifi-types.cc.o
+[170/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/wifi-mac.cc.o
+[171/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/wifi-remote-station-manager.cc.o
+[172/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/wifi-phy.cc.o
+[173/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/wifi-tx-vector.cc.o
+[174/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/yans-error-rate-model.cc.o
+[175/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/wifi-utils.cc.o
+[176/388] Building CXX object src/bridge/CMakeFiles/bridge.dir/helper/bridge-helper.cc.o
+[177/388] Building CXX object src/bridge/CMakeFiles/bridge.dir/model/bridge-channel.cc.o
+[178/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/yans-wifi-channel.cc.o
+[179/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/yans-wifi-phy.cc.o
+[180/388] Building CXX object src/bridge/CMakeFiles/bridge.dir/model/bridge-net-device.cc.o
+[181/388] Building CXX object src/wifi/CMakeFiles/wifi.dir/model/wifi-spectrum-value-helper.cc.o
+[182/388] Building CXX object src/stats/CMakeFiles/stats.dir/model/basic-data-calculators.cc.o
+[183/388] Building CXX object src/stats/CMakeFiles/stats.dir/model/data-calculator.cc.o
+[184/388] Building CXX object src/stats/CMakeFiles/stats.dir/model/data-collection-object.cc.o
+[185/388] Building CXX object src/stats/CMakeFiles/stats.dir/model/boolean-probe.cc.o
+[186/388] Building CXX object src/stats/CMakeFiles/stats.dir/model/data-collector.cc.o
+[187/388] Building CXX object src/stats/CMakeFiles/stats.dir/helper/file-helper.cc.o
+[188/388] Building CXX object src/stats/CMakeFiles/stats.dir/model/data-output-interface.cc.o
+[189/388] Building CXX object src/stats/CMakeFiles/stats.dir/model/get-wildcard-matches.cc.o
+[190/388] Building CXX object src/stats/CMakeFiles/stats.dir/helper/gnuplot-helper.cc.o
+[191/388] Building CXX object src/stats/CMakeFiles/stats.dir/model/file-aggregator.cc.o
+[192/388] Building CXX object src/stats/CMakeFiles/stats.dir/model/histogram.cc.o
+[193/388] Building CXX object src/stats/CMakeFiles/stats.dir/model/gnuplot.cc.o
+[194/388] Building CXX object src/stats/CMakeFiles/stats.dir/model/omnet-data-output.cc.o
+[195/388] Building CXX object src/stats/CMakeFiles/stats.dir/model/probe.cc.o
+[196/388] Building CXX object src/stats/CMakeFiles/stats.dir/model/double-probe.cc.o
+[197/388] Building CXX object src/stats/CMakeFiles/stats.dir/model/gnuplot-aggregator.cc.o
+[198/388] Building CXX object src/stats/CMakeFiles/stats.dir/model/time-data-calculators.cc.o
+[199/388] Building CXX object src/core/CMakeFiles/core.dir/model/int64x64-128.cc.o
+[200/388] Building CXX object src/core/CMakeFiles/core.dir/helper/csv-reader.cc.o
+[201/388] Building CXX object src/stats/CMakeFiles/stats.dir/model/time-series-adaptor.cc.o
+[202/388] Building CXX object src/core/CMakeFiles/core.dir/model/unix-fd-reader.cc.o
+[203/388] Building CXX object src/stats/CMakeFiles/stats.dir/model/uinteger-16-probe.cc.o
+[204/388] Building CXX object src/stats/CMakeFiles/stats.dir/model/time-probe.cc.o
+[205/388] Building CXX object src/core/CMakeFiles/core.dir/helper/random-variable-stream-helper.cc.o
+[206/388] Building CXX object src/stats/CMakeFiles/stats.dir/model/uinteger-8-probe.cc.o
+[207/388] Building CXX object src/stats/CMakeFiles/stats.dir/model/uinteger-32-probe.cc.o
+[208/388] Building CXX object src/core/CMakeFiles/core.dir/helper/event-garbage-collector.cc.o
+[209/388] Building CXX object src/core/CMakeFiles/core.dir/model/scheduler.cc.o
+[210/388] Building CXX object src/core/CMakeFiles/core.dir/model/event-id.cc.o
+[211/388] Building CXX object src/core/CMakeFiles/core.dir/model/list-scheduler.cc.o
+[212/388] Building CXX object src/core/CMakeFiles/core.dir/model/time.cc.o
+[213/388] Building CXX object src/core/CMakeFiles/core.dir/model/map-scheduler.cc.o
+[214/388] Building CXX object src/core/CMakeFiles/core.dir/model/event-impl.cc.o
+[215/388] Building CXX object src/core/CMakeFiles/core.dir/model/heap-scheduler.cc.o
+[216/388] Building CXX object src/core/CMakeFiles/core.dir/model/priority-queue-scheduler.cc.o
+[217/388] Building CXX object src/core/CMakeFiles/core.dir/model/calendar-scheduler.cc.o
+[218/388] Building CXX object src/core/CMakeFiles/core.dir/model/simulator-impl.cc.o
+[219/388] Building CXX object src/core/CMakeFiles/core.dir/model/default-simulator-impl.cc.o
+[220/388] Building CXX object src/core/CMakeFiles/core.dir/model/watchdog.cc.o
+[221/388] Building CXX object src/core/CMakeFiles/core.dir/model/timer.cc.o
+[222/388] Building CXX object src/core/CMakeFiles/core.dir/model/synchronizer.cc.o
+[223/388] Building CXX object src/core/CMakeFiles/core.dir/model/simulator.cc.o
+[224/388] Building CXX object src/core/CMakeFiles/core.dir/model/breakpoint.cc.o
+[225/388] Building CXX object src/core/CMakeFiles/core.dir/model/environment-variable.cc.o
+[226/388] Building CXX object src/core/CMakeFiles/core.dir/model/attribute-construction-list.cc.o
+[227/388] Building CXX object src/core/CMakeFiles/core.dir/model/object.cc.o
+[228/388] Building CXX object src/core/CMakeFiles/core.dir/model/rng-seed-manager.cc.o
+[229/388] Building CXX object src/core/CMakeFiles/core.dir/model/log.cc.o
+[230/388] Building CXX object src/core/CMakeFiles/core.dir/model/rng-stream.cc.o
+[231/388] Building CXX object src/core/CMakeFiles/core.dir/model/object-base.cc.o
+[232/388] Building CXX object src/core/CMakeFiles/core.dir/model/attribute.cc.o
+[233/388] Building CXX object src/core/CMakeFiles/core.dir/model/type-id.cc.o
+[234/388] Building CXX object src/core/CMakeFiles/core.dir/model/boolean.cc.o
+[235/388] Building CXX object src/core/CMakeFiles/core.dir/model/test.cc.o
+[236/388] Building CXX object src/core/CMakeFiles/core.dir/model/integer.cc.o
+[237/388] Building CXX object src/core/CMakeFiles/core.dir/model/uinteger.cc.o
+[238/388] Building CXX object src/core/CMakeFiles/core.dir/model/random-variable-stream.cc.o
+[239/388] Building CXX object src/core/CMakeFiles/core.dir/model/double.cc.o
+[240/388] Building CXX object src/core/CMakeFiles/core.dir/model/int64x64.cc.o
+[241/388] Building CXX object src/core/CMakeFiles/core.dir/model/string.cc.o
+[242/388] Building CXX object src/core/CMakeFiles/core.dir/model/pointer.cc.o
+[243/388] Building CXX object src/core/CMakeFiles/core.dir/model/trace-source-accessor.cc.o
+[244/388] Building CXX object src/core/CMakeFiles/core.dir/model/object-ptr-container.cc.o
+[245/388] Building CXX object src/core/CMakeFiles/core.dir/model/command-line.cc.o
+[246/388] Building CXX object src/core/CMakeFiles/core.dir/model/object-factory.cc.o
+[247/388] Building CXX object src/core/CMakeFiles/core.dir/model/callback.cc.o
+[248/388] Building CXX object src/core/CMakeFiles/core.dir/model/global-value.cc.o
+[249/388] Building CXX object src/core/CMakeFiles/core.dir/model/fatal-impl.cc.o
+[250/388] Building CXX object src/core/CMakeFiles/core.dir/model/hash-function.cc.o
+[251/388] Building CXX object src/core/CMakeFiles/core.dir/model/hash-murmur3.cc.o
+[252/388] Building CXX object src/core/CMakeFiles/core.dir/model/vector.cc.o
+[253/388] Building CXX object src/core/CMakeFiles/core.dir/model/hash-fnv.cc.o
+[254/388] Building CXX object src/core/CMakeFiles/core.dir/model/hash.cc.o
+[255/388] Building CXX object src/core/CMakeFiles/core.dir/model/ascii-file.cc.o
+[256/388] Building CXX object src/core/CMakeFiles/core.dir/model/names.cc.o
+[257/388] Building CXX object src/core/CMakeFiles/core.dir/model/config.cc.o
+[258/388] Building CXX object src/core/CMakeFiles/core.dir/model/node-printer.cc.o
+[259/388] Building CXX object src/core/CMakeFiles/core.dir/model/show-progress.cc.o
+[260/388] Building CXX object src/core/CMakeFiles/core.dir/model/des-metrics.cc.o
+[261/388] Building CXX object src/core/CMakeFiles/core.dir/model/system-wall-clock-timestamp.cc.o
+[262/388] Building CXX object src/core/CMakeFiles/core.dir/model/time-printer.cc.o
+[263/388] Building CXX object src/core/CMakeFiles/core.dir/model/system-wall-clock-ms.cc.o
+[264/388] Building CXX object src/core/CMakeFiles/core.dir/model/demangle.cc.o
+[265/388] Building CXX object src/core/CMakeFiles/core.dir/model/trickle-timer.cc.o
+[266/388] Building CXX object src/core/CMakeFiles/core.dir/model/wall-clock-synchronizer.cc.o
+[267/388] Building CXX object src/core/CMakeFiles/core.dir/model/matrix-array.cc.o
+[268/388] Building CXX object src/core/CMakeFiles/core.dir/model/realtime-simulator-impl.cc.o
+[269/388] Building CXX object src/traffic-control/CMakeFiles/traffic-control.dir/helper/queue-disc-container.cc.o
+[270/388] Building CXX object src/core/CMakeFiles/core.dir/model/length.cc.o
+[271/388] Building CXX object src/core/CMakeFiles/core.dir/model/system-path.cc.o
+[272/388] Building CXX object src/core/CMakeFiles/core.dir/model/example-as-test.cc.o
+[273/388] Linking CXX shared library /home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/build/lib/libns3.48-core-optimized.so
+[274/388] Linking CXX shared library /home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/build/lib/libns3.48-stats-optimized.so
+[275/388] Linking CXX shared library /home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/build/lib/libns3.48-network-optimized.so
+[276/388] Linking CXX shared library /home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/build/lib/libns3.48-energy-optimized.so
+[277/388] Linking CXX shared library /home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/build/lib/libns3.48-bridge-optimized.so
+[278/388] Building CXX object src/traffic-control/CMakeFiles/traffic-control.dir/model/fifo-queue-disc.cc.o
+[279/388] Building CXX object src/traffic-control/CMakeFiles/traffic-control.dir/helper/traffic-control-helper.cc.o
+[280/388] Building CXX object src/traffic-control/CMakeFiles/traffic-control.dir/model/fq-cobalt-queue-disc.cc.o
+[281/388] Building CXX object src/traffic-control/CMakeFiles/traffic-control.dir/model/fq-codel-queue-disc.cc.o
+[282/388] Building CXX object src/traffic-control/CMakeFiles/traffic-control.dir/model/codel-queue-disc.cc.o
+[283/388] Building CXX object src/traffic-control/CMakeFiles/traffic-control.dir/model/mq-queue-disc.cc.o
+[284/388] Building CXX object src/traffic-control/CMakeFiles/traffic-control.dir/model/packet-filter.cc.o
+[285/388] Building CXX object src/traffic-control/CMakeFiles/traffic-control.dir/model/cobalt-queue-disc.cc.o
+[286/388] Building CXX object src/traffic-control/CMakeFiles/traffic-control.dir/model/fq-pie-queue-disc.cc.o
+[287/388] Building CXX object src/traffic-control/CMakeFiles/traffic-control.dir/model/pfifo-fast-queue-disc.cc.o
+[288/388] Building CXX object src/traffic-control/CMakeFiles/traffic-control.dir/model/prio-queue-disc.cc.o
+[289/388] Building CXX object src/traffic-control/CMakeFiles/traffic-control.dir/model/pie-queue-disc.cc.o
+[290/388] Building CXX object src/traffic-control/CMakeFiles/traffic-control.dir/model/red-queue-disc.cc.o
+[291/388] Building CXX object src/internet-apps/CMakeFiles/internet-apps.dir/helper/dhcp-helper.cc.o
+[292/388] Building CXX object src/internet-apps/CMakeFiles/internet-apps.dir/helper/ping-helper.cc.o
+[293/388] Building CXX object src/internet-apps/CMakeFiles/internet-apps.dir/helper/dhcp6-helper.cc.o
+[294/388] Building CXX object src/traffic-control/CMakeFiles/traffic-control.dir/model/tbf-queue-disc.cc.o
+[295/388] Building CXX object src/traffic-control/CMakeFiles/traffic-control.dir/model/traffic-control-layer.cc.o
+[296/388] Building CXX object src/internet-apps/CMakeFiles/internet-apps.dir/helper/radvd-helper.cc.o
+[297/388] Building CXX object src/internet-apps/CMakeFiles/internet-apps.dir/helper/v4traceroute-helper.cc.o
+[298/388] Building CXX object src/internet-apps/CMakeFiles/internet-apps.dir/model/dhcp-header.cc.o
+[299/388] Building CXX object src/internet-apps/CMakeFiles/internet-apps.dir/model/dhcp6-duid.cc.o
+[300/388] Building CXX object src/traffic-control/CMakeFiles/traffic-control.dir/model/queue-disc.cc.o
+[301/388] Building CXX object src/internet-apps/CMakeFiles/internet-apps.dir/model/dhcp-server.cc.o
+[302/388] Linking CXX shared library /home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/build/lib/libns3.48-traffic-control-optimized.so
+[303/388] Building CXX object src/internet-apps/CMakeFiles/internet-apps.dir/model/dhcp-client.cc.o
+[304/388] Building CXX object src/internet-apps/CMakeFiles/internet-apps.dir/model/dhcp6-options.cc.o
+[305/388] Building CXX object src/internet-apps/CMakeFiles/internet-apps.dir/model/dhcp6-header.cc.o
+[306/388] Building CXX object src/internet-apps/CMakeFiles/internet-apps.dir/model/radvd-prefix.cc.o
+[307/388] Linking CXX shared library /home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/build/lib/libns3.48-internet-optimized.so
+[308/388] Building CXX object src/internet-apps/CMakeFiles/internet-apps.dir/model/radvd-interface.cc.o
+[309/388] Linking CXX shared library /home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/build/lib/libns3.48-flow-monitor-optimized.so
+[310/388] Linking CXX shared library /home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/build/lib/libns3.48-applications-optimized.so
+[311/388] Building CXX object src/internet-apps/CMakeFiles/internet-apps.dir/model/radvd.cc.o
+[312/388] Building CXX object src/internet-apps/CMakeFiles/internet-apps.dir/model/dhcp6-client.cc.o
+[313/388] Building CXX object src/internet-apps/CMakeFiles/internet-apps.dir/model/v4traceroute.cc.o
+[314/388] Building CXX object src/internet-apps/CMakeFiles/internet-apps.dir/model/ping.cc.o
+[315/388] Building CXX object src/internet-apps/CMakeFiles/internet-apps.dir/model/dhcp6-server.cc.o
+[316/388] Building CXX object src/spectrum/CMakeFiles/spectrum.dir/helper/spectrum-analyzer-helper.cc.o
+[317/388] Linking CXX shared library /home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/build/lib/libns3.48-internet-apps-optimized.so
+[318/388] Building CXX object src/spectrum/CMakeFiles/spectrum.dir/helper/adhoc-aloha-noack-ideal-phy-helper.cc.o
+[319/388] Building CXX object src/spectrum/CMakeFiles/spectrum.dir/helper/spectrum-helper.cc.o
+[320/388] Building CXX object src/spectrum/CMakeFiles/spectrum.dir/model/aloha-noack-mac-header.cc.o
+[321/388] Building CXX object src/spectrum/CMakeFiles/spectrum.dir/helper/waveform-generator-helper.cc.o
+[322/388] Building CXX object src/spectrum/CMakeFiles/spectrum.dir/helper/tv-spectrum-transmitter-helper.cc.o
+[323/388] Building CXX object src/spectrum/CMakeFiles/spectrum.dir/model/constant-spectrum-propagation-loss.cc.o
+[324/388] Building CXX object src/spectrum/CMakeFiles/spectrum.dir/model/half-duplex-ideal-phy-signal-parameters.cc.o
+[325/388] Building CXX object src/spectrum/CMakeFiles/spectrum.dir/model/friis-spectrum-propagation-loss.cc.o
+[326/388] Building CXX object src/spectrum/CMakeFiles/spectrum.dir/model/ism-spectrum-value-helper.cc.o
+[327/388] Building CXX object src/spectrum/CMakeFiles/spectrum.dir/model/microwave-oven-spectrum-value-helper.cc.o
+[328/388] Building CXX object src/spectrum/CMakeFiles/spectrum.dir/model/hexagonal-wraparound-model.cc.o
+[329/388] Building CXX object src/spectrum/CMakeFiles/spectrum.dir/model/matrix-based-channel-model.cc.o
+[330/388] Building CXX object src/spectrum/CMakeFiles/spectrum.dir/model/non-communicating-net-device.cc.o
+[331/388] Building CXX object src/spectrum/CMakeFiles/spectrum.dir/model/aloha-noack-net-device.cc.o
+[332/388] Building CXX object src/spectrum/CMakeFiles/spectrum.dir/model/phased-array-spectrum-propagation-loss-model.cc.o
+[333/388] Building CXX object src/spectrum/CMakeFiles/spectrum.dir/model/half-duplex-ideal-phy.cc.o
+[334/388] Building CXX object src/spectrum/CMakeFiles/spectrum.dir/model/spectrum-converter.cc.o
+[335/388] Building CXX object src/spectrum/CMakeFiles/spectrum.dir/model/single-model-spectrum-channel.cc.o
+[336/388] Building CXX object src/spectrum/CMakeFiles/spectrum.dir/model/multi-model-spectrum-channel.cc.o
+[337/388] Building CXX object src/spectrum/CMakeFiles/spectrum.dir/model/spectrum-error-model.cc.o
+[338/388] Building CXX object src/spectrum/CMakeFiles/spectrum.dir/model/spectrum-interference.cc.o
+[339/388] Building CXX object src/spectrum/CMakeFiles/spectrum.dir/model/spectrum-model-300kHz-300GHz-log.cc.o
+[340/388] Building CXX object src/spectrum/CMakeFiles/spectrum.dir/model/spectrum-model-ism2400MHz-res1MHz.cc.o
+[341/388] Building CXX object src/spectrum/CMakeFiles/spectrum.dir/model/spectrum-model.cc.o
+[342/388] Building CXX object src/spectrum/CMakeFiles/spectrum.dir/model/spectrum-analyzer.cc.o
+[343/388] Building CXX object src/spectrum/CMakeFiles/spectrum.dir/model/spectrum-signal-parameters.cc.o
+[344/388] Building CXX object src/spectrum/CMakeFiles/spectrum.dir/model/spectrum-transmit-filter.cc.o
+[345/388] Building CXX object src/spectrum/CMakeFiles/spectrum.dir/model/spectrum-propagation-loss-model.cc.o
+[346/388] Building CXX object src/spectrum/CMakeFiles/spectrum.dir/model/spectrum-channel.cc.o
+[347/388] Building CXX object src/spectrum/CMakeFiles/spectrum.dir/model/spectrum-phy.cc.o
+[348/388] Building CXX object src/spectrum/CMakeFiles/spectrum.dir/model/spectrum-value.cc.o
+[349/388] Building CXX object src/spectrum/CMakeFiles/spectrum.dir/model/three-gpp-spectrum-propagation-loss-model.cc.o
+[350/388] Building CXX object src/spectrum/CMakeFiles/spectrum.dir/model/trace-fading-loss-model.cc.o
+[351/388] Building CXX object src/spectrum/CMakeFiles/spectrum.dir/model/wraparound-model.cc.o
+[352/388] Building CXX object src/spectrum/CMakeFiles/spectrum.dir/model/tv-spectrum-transmitter.cc.o
+[353/388] Building CXX object src/spectrum/CMakeFiles/spectrum.dir/model/two-ray-spectrum-propagation-loss-model.cc.o
+[354/388] Building CXX object src/antenna/CMakeFiles/antenna.dir/model/circular-aperture-antenna-model.cc.o
+[355/388] Building CXX object src/spectrum/CMakeFiles/spectrum.dir/model/waveform-generator.cc.o
+[356/388] Building CXX object src/antenna/CMakeFiles/antenna.dir/model/antenna-model.cc.o
+[357/388] Building CXX object src/antenna/CMakeFiles/antenna.dir/model/angles.cc.o
+[358/388] Building CXX object src/antenna/CMakeFiles/antenna.dir/model/parabolic-antenna-model.cc.o
+[359/388] Building CXX object src/antenna/CMakeFiles/antenna.dir/model/cosine-antenna-model.cc.o
+[360/388] Building CXX object src/antenna/CMakeFiles/antenna.dir/model/isotropic-antenna-model.cc.o
+[361/388] Building CXX object src/antenna/CMakeFiles/antenna.dir/model/phased-array-model.cc.o
+[362/388] Building CXX object src/antenna/CMakeFiles/antenna.dir/model/three-gpp-antenna-model.cc.o
+[363/388] Building CXX object src/antenna/CMakeFiles/antenna.dir/model/uniform-planar-array.cc.o
+[364/388] Linking CXX shared library /home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/build/lib/libns3.48-antenna-optimized.so
+[365/388] Building CXX object src/buildings/CMakeFiles/buildings.dir/helper/building-container.cc.o
+[366/388] Linking CXX shared library /home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/build/lib/libns3.48-mobility-optimized.so
+[367/388] Linking CXX shared library /home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/build/lib/libns3.48-propagation-optimized.so
+[368/388] Building CXX object src/buildings/CMakeFiles/buildings.dir/helper/building-allocator.cc.o
+[369/388] Building CXX object src/buildings/CMakeFiles/buildings.dir/helper/buildings-helper.cc.o
+[370/388] Building CXX object src/buildings/CMakeFiles/buildings.dir/model/building-list.cc.o
+[371/388] Building CXX object src/buildings/CMakeFiles/buildings.dir/helper/building-position-allocator.cc.o
+[372/388] Building CXX object src/buildings/CMakeFiles/buildings.dir/model/buildings-channel-condition-model.cc.o
+[373/388] Building CXX object src/buildings/CMakeFiles/buildings.dir/model/buildings-propagation-loss-model.cc.o
+[374/388] Building CXX object src/buildings/CMakeFiles/buildings.dir/model/building.cc.o
+[375/388] Building CXX object src/buildings/CMakeFiles/buildings.dir/model/itu-r-1238-propagation-loss-model.cc.o
+[376/388] Building CXX object src/spectrum/CMakeFiles/spectrum.dir/model/three-gpp-channel-model.cc.o
+[377/388] Building CXX object src/buildings/CMakeFiles/buildings.dir/model/mobility-building-info.cc.o
+[378/388] Building CXX object src/buildings/CMakeFiles/buildings.dir/model/hybrid-buildings-propagation-loss-model.cc.o
+[379/388] Building CXX object src/buildings/CMakeFiles/buildings.dir/model/oh-buildings-propagation-loss-model.cc.o
+[380/388] Building CXX object src/buildings/CMakeFiles/buildings.dir/model/three-gpp-v2v-channel-condition-model.cc.o
+[381/388] Building CXX object src/buildings/CMakeFiles/buildings.dir/model/random-walk-2d-outdoor-mobility-model.cc.o
+[382/388] Linking CXX shared library /home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/build/lib/libns3.48-buildings-optimized.so
+[383/388] Linking CXX shared library /home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/build/lib/libns3.48-spectrum-optimized.so
+[384/388] Linking CXX shared library /home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/build/lib/libns3.48-wifi-optimized.so
+[385/388] Linking CXX shared library /home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/build/lib/libns3.48-tvqmaodv-optimized.so
+[386/388] Linking CXX shared library /home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/build/lib/libns3.48-aodv-optimized.so
+[387/388] Building CXX object scratch/CMakeFiles/scratch_tvqmaodv-sim.dir/tvqmaodv-sim.cc.o
+[388/388] Linking CXX executable /home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/build/scratch/ns3.48-tvqmaodv-sim-optimized
+Finished executing the following commands:
+/usr/bin/cmake --build /home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/cmake-cache -j 7 --target scratch_tvqmaodv-sim
+-rwxrwxr-x 1 thayhiendaytoan thayhiendaytoan 564120 Dec 29 09:38 /home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/build/scratch/ns3.48-tvqmaodv-sim-optimized
+stage check: 64 runs, 0 done
+[09:39:13] 3/64 done, 0 failed, elapsed 0.6 min
+[09:39:27] 6/64 done, 0 failed, elapsed 0.8 min
+[09:39:40] 9/64 done, 0 failed, elapsed 1.0 min
+[09:39:43] 12/64 done, 0 failed, elapsed 1.1 min
+[09:40:02] 15/64 done, 0 failed, elapsed 1.4 min
+[09:40:10] 18/64 done, 0 failed, elapsed 1.5 min
+[09:40:31] 21/64 done, 0 failed, elapsed 1.9 min
+[09:40:36] 24/64 done, 0 failed, elapsed 1.9 min
+[09:40:40] 27/64 done, 0 failed, elapsed 2.0 min
+[09:41:06] 30/64 done, 0 failed, elapsed 2.4 min
+[09:42:18] 33/64 done, 0 failed, elapsed 3.7 min
+[09:42:51] 36/64 done, 0 failed, elapsed 4.2 min
+[09:43:59] 39/64 done, 0 failed, elapsed 5.3 min
+[09:44:32] 42/64 done, 0 failed, elapsed 5.9 min
+[09:44:47] 45/64 done, 0 failed, elapsed 6.1 min
+[09:45:46] 48/64 done, 0 failed, elapsed 7.1 min
+[09:46:01] 51/64 done, 0 failed, elapsed 7.4 min
+[09:46:40] 54/64 done, 0 failed, elapsed 8.0 min
+[09:47:38] 57/64 done, 0 failed, elapsed 9.0 min
+[09:47:51] 60/64 done, 0 failed, elapsed 9.2 min
+[09:48:34] 63/64 done, 0 failed, elapsed 9.9 min
+[09:48:38] 64/64 done, 0 failed, elapsed 10.0 min
+stage check: 64 runs, commit(s) ['a209a78']
+failed runs: 0
+
+condition           protocol     n    PDR%  delay ms     NRL  ctrl kB  choice% off-head%  wall s
+K0-v30-h0-arp0      AODV         2   87.83      34.3    2.53     1085      nan       nan    47.5
+K0-v30-h0-arp0      AOMDV        2   90.40      33.8    1.14      586     15.4       0.0    33.6
+K0-v30-h0-arp0      PMAODV       2   88.30      28.4    1.08      543     16.3       9.6    32.7
+K0-v30-h0-arp0      QMAODV       2   92.26      27.8    1.11      583     15.9       6.8    33.6
+K0-v30-h0-arp1      AODV         2   89.43      22.6    2.47     1080      nan       nan    47.0
+K0-v30-h0-arp1      AOMDV        2   92.40      27.5    1.09      575     15.6       0.0    34.8
+K0-v30-h0-arp1      PMAODV       2   92.47      33.2    1.03      546     16.7       9.7    34.0
+K0-v30-h0-arp1      QMAODV       2   92.10      32.8    1.10      577     16.1       7.7    33.9
+K0-v30-h1-arp0      AODV         2   87.98      27.1    1.56      668      nan       nan    32.9
+K0-v30-h1-arp0      AOMDV        2   90.36      28.1    1.07      554     16.0       0.0    28.8
+K0-v30-h1-arp0      PMAODV       2   88.47      23.8    1.06      537     17.0       9.7    27.7
+K0-v30-h1-arp0      QMAODV       2   92.64      30.3    1.06      563     16.3       6.0    29.6
+K0-v30-h1-arp1      AODV         2   91.53      21.2    1.52      678      nan       nan    33.5
+K0-v30-h1-arp1      AOMDV        2   92.97      25.9    1.06      565     15.7       0.0    29.7
+K0-v30-h1-arp1      PMAODV       2   92.43      23.5    1.00      532     16.9       9.8    28.6
+K0-v30-h1-arp1      QMAODV       2   93.74      31.5    1.02      549     16.7       6.5    29.8
+K2-v30-h0-arp0      AODV         2   18.92     101.1   32.95     3012      nan       nan    98.8
+K2-v30-h0-arp0      AOMDV        2   24.85     142.7   18.98     2650      7.9       0.0    78.4
+K2-v30-h0-arp0      PMAODV       2   28.14     112.8   15.38     2442      6.4       3.6    75.8
+K2-v30-h0-arp0      QMAODV       2   30.19     108.0   13.82     2373      7.3       3.3    70.3
+K2-v30-h0-arp1      AODV         2   19.29     444.7   72.20     7072      nan       nan   202.6
+K2-v30-h0-arp1      AOMDV        2   37.12     296.4   16.63     3472      7.4       0.0   120.5
+K2-v30-h0-arp1      PMAODV       2   38.03     266.7   16.08     3432      6.4       3.8   120.1
+K2-v30-h0-arp1      QMAODV       2   38.69     302.6   16.27     3537      7.0       3.4    87.2
+K2-v30-h1-arp0      AODV         2   21.28     102.8   31.33     3297      nan       nan   102.0
+K2-v30-h1-arp0      AOMDV        2   32.67     115.5   12.75     2387      9.1       0.0    73.7
+K2-v30-h1-arp0      PMAODV       2   32.25     108.7   11.96     2203      8.4       4.9    70.5
+K2-v30-h1-arp0      QMAODV       2   31.01     114.8   12.71     2245      8.4       3.7    68.5
+K2-v30-h1-arp1      AODV         2   18.63     451.6   74.99     7093      nan       nan   199.1
+K2-v30-h1-arp1      AOMDV        2   41.54     252.6   13.98     3264      8.9       0.0   114.2
+K2-v30-h1-arp1      PMAODV       2   41.86     246.0   14.40     3372      8.4       4.9   115.7
+K2-v30-h1-arp1      QMAODV       2   41.84     244.8   13.89     3257      7.9       3.3   105.8
+
+== end 2026-12-29 09:48:38, exit code 0

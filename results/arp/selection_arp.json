@@ -1,0 +1,30 @@
+{
+ "arpDead": 5.0,
+ "rule": "highest mean PDR over every protocol and\n    condition; values within 0.5 points of the best are ranked by mean end-to-end delay (lowest first).",
+ "stats": {
+  "0.0": {
+   "pdr": 50.7827525,
+   "delay_ms": 75.67425083333333
+  },
+  "0.5": {
+   "pdr": 63.23670666666666,
+   "delay_ms": 160.97964833333333
+  },
+  "1.0": {
+   "pdr": 63.2852975,
+   "delay_ms": 159.75444333333334
+  },
+  "2.0": {
+   "pdr": 63.517784999999996,
+   "delay_ms": 152.20486916666667
+  },
+  "5.0": {
+   "pdr": 63.353230833333335,
+   "delay_ms": 146.81982166666666
+  },
+  "10.0": {
+   "pdr": 62.998239166666664,
+   "delay_ms": 136.94128
+  }
+ }
+}

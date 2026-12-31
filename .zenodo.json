@@ -1,0 +1,9 @@
+{
+  "title": "H-SAQMAODV: hybrid Q-learning and self-adaptive route maintenance multipath routing for UAV-enabled ad hoc IoT networks (code and data)",
+  "upload_type": "software",
+  "description": "ns-3.48 implementation of H-SAQMAODV and of the compared protocols (AODV, AOMDV, PMAODV, QMAODV, HQA-R) on a common multipath core, with the scenario definitions, the raw outputs and summaries of every evaluation stage (screening, selection and test on disjoint seeds), and the scripts that produce the tables and figures of the manuscript.",
+  "creators": [{"name": "Le, Trong-Hien", "affiliation": "Industrial University of Ho Chi Minh City"}],
+  "license": "GPL-2.0-only",
+  "keywords": ["FANET", "multipath routing", "Q-learning", "local repair", "ns-3", "UAV"],
+  "version": "1.0"
+}

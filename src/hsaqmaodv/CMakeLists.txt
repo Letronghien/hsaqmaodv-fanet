@@ -1,0 +1,25 @@
+build_lib(
+  LIBNAME hsaqmaodv
+  SOURCE_FILES
+    helper/hsaqmaodv-helper.cc
+    model/hsaqmaodv-dpd.cc
+    model/hsaqmaodv-id-cache.cc
+    model/hsaqmaodv-neighbor.cc
+    model/hsaqmaodv-packet.cc
+    model/hsaqmaodv-routing-protocol.cc
+    model/hsaqmaodv-rqueue.cc
+    model/hsaqmaodv-rtable.cc
+  HEADER_FILES
+    helper/hsaqmaodv-helper.h
+    model/hsaqmaodv-dpd.h
+    model/hsaqmaodv-id-cache.h
+    model/hsaqmaodv-neighbor.h
+    model/hsaqmaodv-packet.h
+    model/hsaqmaodv-routing-protocol.h
+    model/hsaqmaodv-rqueue.h
+    model/hsaqmaodv-rtable.h
+  LIBRARIES_TO_LINK
+    ${libapplications}
+    ${libinternet-apps}
+    ${libwifi}
+)

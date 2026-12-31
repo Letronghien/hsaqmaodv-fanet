@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "H-SAQMAODV: hybrid Q-learning and self-adaptive route maintenance multipath routing for UAV-enabled ad hoc IoT networks (code and data)"
+authors:
+  - family-names: Le
+    given-names: Trong-Hien
+    affiliation: "Industrial University of Ho Chi Minh City"
+version: "1.0"
+date-released: 2026-12-31
+license: GPL-2.0-only
+keywords: [FANET, multipath routing, Q-learning, local repair, ns-3, UAV]

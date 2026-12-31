@@ -1,0 +1,111 @@
+== stage test-t3, start 2026-12-30 23:43:23, host ns3-uav.us-central1-a.c.project-47721289-7bdf-497d-8e8.internal, user thayhiendaytoan, 8 CPU
+== repo commit d72d4be TEST stages test-t1/t4/t2/t3 with paired Wilcoxon-Holm report and core diagnostics (link breaks, RERR); design Section 7 frozen
+== link modules and scratch files
+== build (-j 8)
+[0/2] Re-checking globbed directories...
+ninja: no work to do.
+Finished executing the following commands:
+/usr/bin/cmake --build /home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/cmake-cache -j 7 --target scratch_hsaqmaodv-sim
+-rwxrwxr-x 1 thayhiendaytoan thayhiendaytoan 569616 Dec 30 11:30 /home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/build/scratch/ns3.48-hsaqmaodv-sim-optimized
+ok     --protocol=AODV
+ok     --protocol=AOMDV
+ok     --protocol=PMAODV
+ok     --protocol=QMAODV
+ok     --protocol=HQA-R
+ok     --protocol=H-SAQMAODV
+ok     --protocol=H-SAQMAODV --routingAttrs=ProactiveRefresh=true;RefreshHoldoff=2s;RefreshTvi=0.10;RefreshAckThreshold=0.95
+preflight: 7/7 configurations ok
+stage test-t3: 280 runs, 0 done
+[23:44:07] 14/280 done, 0 failed, elapsed 0.7 min
+[23:44:36] 28/280 done, 0 failed, elapsed 1.1 min
+[23:45:07] 42/280 done, 0 failed, elapsed 1.7 min
+[23:45:28] 56/280 done, 0 failed, elapsed 2.0 min
+[23:46:06] 70/280 done, 0 failed, elapsed 2.6 min
+[23:48:23] 84/280 done, 0 failed, elapsed 4.9 min
+[23:50:21] 98/280 done, 0 failed, elapsed 6.9 min
+[23:52:10] 112/280 done, 0 failed, elapsed 8.7 min
+[23:53:35] 126/280 done, 0 failed, elapsed 10.1 min
+[23:55:35] 140/280 done, 0 failed, elapsed 12.1 min
+[23:59:18] 154/280 done, 0 failed, elapsed 15.9 min
+[00:00:57] 168/280 done, 0 failed, elapsed 17.5 min
+[00:02:24] 182/280 done, 0 failed, elapsed 19.0 min
+[00:03:51] 196/280 done, 0 failed, elapsed 20.4 min
+[00:05:33] 210/280 done, 0 failed, elapsed 22.1 min
+[00:10:38] 224/280 done, 0 failed, elapsed 27.2 min
+[00:15:00] 238/280 done, 0 failed, elapsed 31.5 min
+[00:18:55] 252/280 done, 0 failed, elapsed 35.5 min
+[00:21:40] 266/280 done, 0 failed, elapsed 38.2 min
+[00:25:07] 280/280 done, 0 failed, elapsed 41.7 min
+stage test-t3: 280 runs, commit(s) ['d72d4be']
+failed runs: 0
+
+condition           protocol     n    PDR%  delay ms     NRL  ctrl kB  choice% off-head%  wall s
+K0-L100/AODV        AODV        10   88.35      48.6    3.95      683      nan       nan    21.0
+K0-L100/AOMDV       AOMDV       10   88.47      50.4    2.67      543     14.4       0.0    16.0
+K0-L100/H-SAQMAODV  H-SAQMAODV  10   87.92      36.1    2.34      478     14.7       2.4    15.2
+K0-L100/H-SAQMAODV+ARH-SAQMAODV  10   88.99      43.3    3.45      714     19.2       3.9    20.2
+K0-L100/HQA-R       HQA-R       10   88.45      46.3    2.67      541     14.0       3.8    16.1
+K0-L100/PMAODV      PMAODV      10   87.88      43.8    2.65      535     15.0       8.6    15.7
+K0-L100/QMAODV      QMAODV      10   88.44      47.9    2.64      537     14.4       5.1    15.8
+K0-L500/AODV        AODV        10   83.43      75.7    2.42     1954      nan       nan    78.6
+K0-L500/AOMDV       AOMDV       10   86.97      68.5    1.14     1120     17.1       0.0    61.5
+K0-L500/H-SAQMAODV  H-SAQMAODV  10   88.72      57.4    0.67      691     16.7       2.8    56.4
+K0-L500/H-SAQMAODV+ARH-SAQMAODV  10   88.83      69.9    1.07     1106     21.7       4.6    65.5
+K0-L500/HQA-R       HQA-R       10   88.70      65.6    1.01     1018     16.6       5.6    59.7
+K0-L500/PMAODV      PMAODV      10   89.08      60.6    1.04     1057     16.7       9.7    59.8
+K0-L500/QMAODV      QMAODV      10   89.25      69.3    1.04     1050     16.3       6.9    61.2
+K2-L100/AODV        AODV        10   32.80     274.4   82.06     5422      nan       nan   164.1
+K2-L100/AOMDV       AOMDV       10   66.78      98.7    9.12     1376     10.8       0.0    51.0
+K2-L100/H-SAQMAODV  H-SAQMAODV  10   72.17      81.2    8.73     1459     12.8       4.1    54.7
+K2-L100/H-SAQMAODV+ARH-SAQMAODV  10   72.45      84.9    8.87     1489     13.1       4.2    55.3
+K2-L100/HQA-R       HQA-R       10   68.03     106.1    8.98     1381     10.0       3.2    51.1
+K2-L100/PMAODV      PMAODV      10   67.85     100.8    8.97     1374     10.1       6.0    51.2
+K2-L100/QMAODV      QMAODV      10   68.07     100.6    8.80     1353     10.0       4.3    50.1
+K2-L500/AODV        AODV        10   13.43     459.8   49.03     6637      nan       nan   181.0
+K2-L500/AOMDV       AOMDV       10   19.59     433.0   19.78     4330      6.4       0.0   129.7
+K2-L500/H-SAQMAODV  H-SAQMAODV  10   21.99     377.9   12.87     3232      6.5       1.7   120.1
+K2-L500/H-SAQMAODV+ARH-SAQMAODV  10   22.07     382.2   13.03     3288      6.3       1.6   104.5
+K2-L500/HQA-R       HQA-R       10   19.92     432.1   19.37     4318      5.9       1.7   131.1
+K2-L500/PMAODV      PMAODV      10   19.42     441.7   20.08     4367      5.5       3.1   131.3
+K2-L500/QMAODV      QMAODV      10   19.75     433.3   19.78     4362      5.7       2.2   132.2
+
+pdr per condition: mean [95 % CI half-width]
+condition                   AODV                 AOMDV         H-SAQMAODV+AR            H-SAQMAODV                 HQA-R                PMAODV                QMAODV
+K0-L100             88.35 [1.59]          88.47 [0.69]          88.99 [0.57]          87.92 [0.80]          88.45 [0.75]          87.88 [0.61]          88.44 [0.71]
+K0-L500             83.43 [2.47]          86.97 [0.55]          88.83 [0.97]          88.72 [0.73]          88.70 [0.76]          89.08 [0.82]          89.25 [0.70]
+K2-L100             32.80 [1.14]          66.78 [1.43]          72.45 [1.18]          72.17 [1.44]          68.03 [1.09]          67.85 [1.36]          68.07 [1.29]
+K2-L500             13.43 [0.68]          19.59 [0.83]          22.07 [0.81]          21.99 [0.84]          19.92 [0.71]          19.42 [0.61]          19.75 [0.91]
+
+delay_ms per condition: mean [95 % CI half-width]
+condition                   AODV                 AOMDV         H-SAQMAODV+AR            H-SAQMAODV                 HQA-R                PMAODV                QMAODV
+K0-L100              48.6 [7.59]          50.4 [11.49]          43.3 [10.31]           36.1 [8.72]          46.3 [11.16]          43.8 [10.43]           47.9 [9.53]
+K0-L500              75.7 [8.10]           68.5 [6.26]           69.9 [9.48]           57.4 [5.78]           65.6 [8.40]           60.6 [4.09]           69.3 [9.38]
+K2-L100            274.4 [19.45]           98.7 [7.97]           84.9 [6.34]           81.2 [5.29]          106.1 [6.14]          100.8 [6.11]         100.6 [10.20]
+K2-L500            459.8 [17.66]         433.0 [13.35]         382.2 [11.90]         377.9 [13.63]          432.1 [8.04]         441.7 [12.66]          433.3 [9.95]
+
+nrl per condition: mean [95 % CI half-width]
+condition                   AODV                 AOMDV         H-SAQMAODV+AR            H-SAQMAODV                 HQA-R                PMAODV                QMAODV
+K0-L100              3.95 [0.22]           2.67 [0.07]           3.45 [0.08]           2.34 [0.05]           2.67 [0.11]           2.65 [0.09]           2.64 [0.10]
+K0-L500              2.42 [0.37]           1.14 [0.09]           1.07 [0.06]           0.67 [0.04]           1.01 [0.06]           1.04 [0.08]           1.04 [0.10]
+K2-L100             82.06 [5.04]           9.12 [0.40]           8.87 [0.37]           8.73 [0.36]           8.98 [0.45]           8.97 [0.42]           8.80 [0.38]
+K2-L500             49.03 [2.90]          19.78 [1.11]          13.03 [0.55]          12.87 [0.72]          19.37 [0.87]          20.08 [0.86]          19.78 [1.23]
+
+H-SAQMAODV minus configuration, PDR points (paired over conditions x seeds); Wilcoxon, Holm
+configuration               n  mean diff          p     p Holm      K0      K1      K2
+AODV                       40     +13.20   8.20e-08   4.92e-07   +2.44    +nan  +23.96
+AOMDV                      40      +2.25   2.23e-06   1.12e-05   +0.60    +nan   +3.89
+PMAODV                     40      +1.64   5.85e-05   2.34e-04   -0.16    +nan   +3.44
+HQA-R                      40      +1.42   2.33e-04   7.00e-04   -0.25    +nan   +3.10
+QMAODV                     40      +1.32   1.60e-03   3.20e-03   -0.52    +nan   +3.17
+H-SAQMAODV+AR              40      -0.38   1.06e-01   1.06e-01   -0.58    +nan   -0.18
+
+diagnostics per configuration (core protocols; mean per run)
+configuration             choice%  explore   breaks    RERR  repair  rep.ok%  refresh   gated
+AOMDV                        13.4        0     9314    3744       0      nan        0       0
+H-SAQMAODV+AR                16.0        0     8998     863    1296     72.9      410    2144
+H-SAQMAODV                   13.0        0     9135     822    1265     73.0        0       0
+HQA-R                        12.8      147     9303    3676       0      nan        0       0
+PMAODV                       13.0        0     9355    3726       0      nan        0       0
+QMAODV                       12.7      969     9301    3695       0      nan        0       0
+
+== end 2026-12-31 00:25:08, exit code 0

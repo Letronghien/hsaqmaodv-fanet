@@ -1,0 +1,214 @@
+== stage screen, start 2026-12-29 12:54:26, host ns3-uav.us-central1-a.c.project-47721289-7bdf-497d-8e8.internal, user thayhiendaytoan, 8 CPU
+== repo commit f9ee872 TVQ-MAODV (TVI, modes, R1-R4) and HQA-R in the core; screening stage with preflight
+== link modules and scratch files
+== build (-j 8)
+[0/2] Re-checking globbed directories...
+[1/6] Building CXX object src/tvqmaodv/CMakeFiles/tvqmaodv.dir/helper/tvqmaodv-helper.cc.o
+[2/6] Building CXX object src/tvqmaodv/CMakeFiles/tvqmaodv.dir/model/tvqmaodv-neighbor.cc.o
+[3/6] Building CXX object src/tvqmaodv/CMakeFiles/tvqmaodv.dir/model/tvqmaodv-routing-protocol.cc.o
+[4/6] Linking CXX shared library /home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/build/lib/libns3.48-tvqmaodv-optimized.so
+[5/6] Building CXX object scratch/CMakeFiles/scratch_tvqmaodv-sim.dir/tvqmaodv-sim.cc.o
+[6/6] Linking CXX executable /home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/build/scratch/ns3.48-tvqmaodv-sim-optimized
+Finished executing the following commands:
+/usr/bin/cmake --build /home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/cmake-cache -j 7 --target scratch_tvqmaodv-sim
+-rwxrwxr-x 1 thayhiendaytoan thayhiendaytoan 569072 Dec 29 12:54 /home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/build/scratch/ns3.48-tvqmaodv-sim-optimized
+ok     --protocol=AOMDV
+ok     --protocol=QMAODV
+ok     --protocol=HQA-R
+ok     --protocol=TVQ-MAODV
+ok     --protocol=TVQ-MAODV --routingAttrs=PathLifeControl=false
+ok     --protocol=TVQ-MAODV --routingAttrs=ProactiveRefresh=false
+ok     --protocol=TVQ-MAODV --routingAttrs=LocalRepair=false
+ok     --protocol=TVQ-MAODV --routingAttrs=Salvage=false
+ok     --protocol=TVQ-MAODV --routingAttrs=FixedMode=GREEDY
+ok     --protocol=TVQ-MAODV --routingAttrs=FixedMode=BYPASS
+ok     --protocol=AOMDV --routingAttrs=LocalRepair=true;Salvage=true
+preflight: 11/11 configurations ok
+== end 2026-12-29 13:25:37, exit code 0
+archive: /home/thayhiendaytoan/tvqmaodv-screen.tgz (4.0K)
+== stage screen, start 2026-12-29 13:35:21, host ns3-uav.us-central1-a.c.project-47721289-7bdf-497d-8e8.internal, user thayhiendaytoan, 8 CPU
+== repo commit 799cdd1 Runner: flatten labels in run file names; stop on a runner error
+== link modules and scratch files
+== build (-j 8)
+[0/2] Re-checking globbed directories...
+ninja: no work to do.
+Finished executing the following commands:
+/usr/bin/cmake --build /home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/cmake-cache -j 7 --target scratch_tvqmaodv-sim
+-rwxrwxr-x 1 thayhiendaytoan thayhiendaytoan 569072 Dec 29 12:54 /home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/build/scratch/ns3.48-tvqmaodv-sim-optimized
+ok     --protocol=AOMDV
+ok     --protocol=QMAODV
+ok     --protocol=HQA-R
+ok     --protocol=TVQ-MAODV
+ok     --protocol=TVQ-MAODV --routingAttrs=PathLifeControl=false
+ok     --protocol=TVQ-MAODV --routingAttrs=ProactiveRefresh=false
+ok     --protocol=TVQ-MAODV --routingAttrs=LocalRepair=false
+ok     --protocol=TVQ-MAODV --routingAttrs=Salvage=false
+ok     --protocol=TVQ-MAODV --routingAttrs=FixedMode=GREEDY
+ok     --protocol=TVQ-MAODV --routingAttrs=FixedMode=BYPASS
+ok     --protocol=AOMDV --routingAttrs=LocalRepair=true;Salvage=true
+preflight: 11/11 configurations ok
+stage screen: 990 runs, 0 done
+[13:38:48] 49/990 done, 0 failed, elapsed 3.3 min
+[13:41:57] 98/990 done, 0 failed, elapsed 6.4 min
+[13:45:01] 147/990 done, 0 failed, elapsed 9.5 min
+[13:48:24] 196/990 done, 0 failed, elapsed 12.9 min
+[13:51:55] 245/990 done, 0 failed, elapsed 16.4 min
+[13:55:45] 294/990 done, 0 failed, elapsed 20.2 min
+[14:00:39] 343/990 done, 0 failed, elapsed 25.1 min
+[14:08:52] 392/990 done, 0 failed, elapsed 33.3 min
+[14:17:03] 441/990 done, 0 failed, elapsed 41.5 min
+[14:26:24] 490/990 done, 0 failed, elapsed 50.9 min
+[14:36:17] 539/990 done, 0 failed, elapsed 60.7 min
+[14:45:15] 588/990 done, 0 failed, elapsed 69.7 min
+[14:55:15] 637/990 done, 0 failed, elapsed 79.7 min
+[15:05:33] 686/990 done, 0 failed, elapsed 90.0 min
+[15:17:43] 735/990 done, 0 failed, elapsed 102.2 min
+[15:28:54] 784/990 done, 0 failed, elapsed 113.4 min
+[15:41:20] 833/990 done, 0 failed, elapsed 125.8 min
+[15:52:56] 882/990 done, 0 failed, elapsed 137.4 min
+[16:04:42] 931/990 done, 0 failed, elapsed 149.2 min
+[16:16:54] 980/990 done, 0 failed, elapsed 161.4 min
+[16:18:32] 990/990 done, 0 failed, elapsed 163.0 min
+stage screen: 990 runs, commit(s) ['799cdd1']
+failed runs: 0
+
+condition           protocol     n    PDR%  delay ms     NRL  ctrl kB  choice% off-head%  wall s
+K0-v10/AOMDV        AOMDV       10   94.25      22.4    0.86      467     11.5       0.0    28.1
+K0-v10/AOMDV+R3R4   AOMDV       10   94.81      19.5    0.75      411     10.9       0.0    26.6
+K0-v10/HQA-R        HQA-R       10   94.44      21.1    0.86      468     11.5       3.5    27.6
+K0-v10/QMAODV       QMAODV      10   94.58      24.7    0.84      459     13.5       5.3    27.9
+K0-v10/TVQ          TVQ-MAODV   10   95.23      23.4    0.95      528     14.0       2.3    30.4
+K0-v10/TVQ-BYPASS   TVQ-MAODV   10   94.97      31.8    2.27     1252     24.8       0.0    45.8
+K0-v10/TVQ-GREEDY   TVQ-MAODV   10   93.80      23.7    0.74      403     12.1       1.0    26.3
+K0-v10/TVQ-noR1     TVQ-MAODV   10   95.39      24.1    0.94      523     14.2       2.2    30.1
+K0-v10/TVQ-noR2     TVQ-MAODV   10   94.69      22.4    0.74      406     11.3       1.6    27.0
+K0-v10/TVQ-noR3     TVQ-MAODV   10   95.10      23.9    1.03      567     14.3       2.6    30.1
+K0-v10/TVQ-noR4     TVQ-MAODV   10   94.73      23.4    0.96      530     13.9       2.3    30.2
+K0-v40/AOMDV        AOMDV       10   91.77      42.7    1.18      619     15.2       0.0    30.0
+K0-v40/AOMDV+R3R4   AOMDV       10   90.63      38.5    0.96      502     15.8       0.0    29.3
+K0-v40/HQA-R        HQA-R       10   91.47      46.6    1.18      618     15.2       4.3    30.5
+K0-v40/QMAODV       QMAODV      10   91.66      46.9    1.17      613     15.9       6.3    30.2
+K0-v40/TVQ          TVQ-MAODV   10   93.45      47.9    1.42      768     19.9       3.5    35.7
+K0-v40/TVQ-BYPASS   TVQ-MAODV   10   93.42      52.9    2.53     1373     25.5       0.0    48.7
+K0-v40/TVQ-GREEDY   TVQ-MAODV   10   91.79      37.8    0.94      502     16.3       2.0    28.6
+K0-v40/TVQ-noR1     TVQ-MAODV   10   93.34      43.2    1.36      739     21.1       3.4    34.4
+K0-v40/TVQ-noR2     TVQ-MAODV   10   91.31      38.7    0.95      502     14.9       2.2    28.7
+K0-v40/TVQ-noR3     TVQ-MAODV   10   93.04      46.0    1.58      845     19.1       3.9    35.6
+K0-v40/TVQ-noR4     TVQ-MAODV   10   92.36      41.2    1.43      765     19.4       3.6    34.7
+K0-v70/AOMDV        AOMDV       10   88.87      69.7    1.38      702     17.2       0.0    32.5
+K0-v70/AOMDV+R3R4   AOMDV       10   90.14      54.0    1.09      571     17.5       0.0    29.5
+K0-v70/HQA-R        HQA-R       10   89.49      74.0    1.41      720     16.8       4.7    31.7
+K0-v70/QMAODV       QMAODV      10   89.71      75.4    1.37      705     16.8       6.7    31.5
+K0-v70/TVQ          TVQ-MAODV   10   91.99      67.6    1.86      990     21.6       2.8    39.2
+K0-v70/TVQ-BYPASS   TVQ-MAODV   10   92.17      70.5    2.72     1455     25.6       0.0    49.0
+K0-v70/TVQ-GREEDY   TVQ-MAODV   10   90.11      55.9    1.09      569     18.5       2.3    29.1
+K0-v70/TVQ-noR1     TVQ-MAODV   10   92.37      63.2    1.82      976     23.7       2.7    39.4
+K0-v70/TVQ-noR2     TVQ-MAODV   10   90.44      57.0    1.11      581     16.6       1.7    30.6
+K0-v70/TVQ-noR3     TVQ-MAODV   10   91.99      79.8    2.06     1087     20.8       2.8    40.8
+K0-v70/TVQ-noR4     TVQ-MAODV   10   90.38      61.7    1.91     1001     22.0       3.0    38.7
+K1-v10/AOMDV        AOMDV       10   70.71     118.6    4.56     1803     14.6       0.0    73.5
+K1-v10/AOMDV+R3R4   AOMDV       10   75.28     103.9    2.87     1240     16.3       0.0    66.7
+K1-v10/HQA-R        HQA-R       10   70.49     113.2    4.58     1798     13.8       4.8    72.7
+K1-v10/QMAODV       QMAODV      10   70.96     123.0    4.62     1823     13.7       5.6    73.9
+K1-v10/TVQ          TVQ-MAODV   10   70.59     141.4    5.05     2046     17.2       2.1    86.9
+K1-v10/TVQ-BYPASS   TVQ-MAODV   10   65.45     178.8    6.88     2591     17.8       0.0   101.7
+K1-v10/TVQ-GREEDY   TVQ-MAODV   10   75.64     101.5    2.86     1240     15.9       3.6    65.4
+K1-v10/TVQ-noR1     TVQ-MAODV   10   69.50     142.8    5.15     2053     17.9       2.1    87.4
+K1-v10/TVQ-noR2     TVQ-MAODV   10   74.98      96.8    2.88     1233     14.9       1.5    63.9
+K1-v10/TVQ-noR3     TVQ-MAODV   10   66.46     162.0    6.73     2491     16.1       2.3    91.1
+K1-v10/TVQ-noR4     TVQ-MAODV   10   70.31     115.7    4.96     2000     17.5       2.3    83.7
+K1-v40/AOMDV        AOMDV       10   67.25     143.3    5.65     2138     14.7       0.0    84.8
+K1-v40/AOMDV+R3R4   AOMDV       10   72.06     142.2    3.62     1502     16.6       0.0    77.4
+K1-v40/HQA-R        HQA-R       10   68.09     148.0    5.61     2152     13.7       4.8    87.7
+K1-v40/QMAODV       QMAODV      10   68.30     143.3    5.55     2137     13.3       5.6    84.5
+K1-v40/TVQ          TVQ-MAODV   10   65.14     206.5    6.56     2467     16.8       1.6   100.9
+K1-v40/TVQ-BYPASS   TVQ-MAODV   10   62.66     232.3    7.45     2693     17.1       0.0   113.8
+K1-v40/TVQ-GREEDY   TVQ-MAODV   10   73.12     139.4    3.49     1469     15.5       3.7    76.8
+K1-v40/TVQ-noR1     TVQ-MAODV   10   65.25     204.2    6.48     2439     17.1       1.5   101.0
+K1-v40/TVQ-noR2     TVQ-MAODV   10   72.46     138.2    3.55     1479     15.1       1.3    75.8
+K1-v40/TVQ-noR3     TVQ-MAODV   10   61.03     228.0    8.56     2952     15.6       1.5   108.3
+K1-v40/TVQ-noR4     TVQ-MAODV   10   66.14     159.5    6.20     2364     17.4       1.5    99.6
+K1-v70/AOMDV        AOMDV       10   67.34     151.5    5.49     2083     15.4       0.0    86.4
+K1-v70/AOMDV+R3R4   AOMDV       10   70.93     164.7    3.77     1542     16.6       0.0    75.1
+K1-v70/HQA-R        HQA-R       10   68.20     168.3    5.49     2108     13.8       4.7    83.9
+K1-v70/QMAODV       QMAODV      10   67.37     162.8    5.77     2186     13.7       5.8    87.0
+K1-v70/TVQ          TVQ-MAODV   10   63.70     244.0    6.99     2574     16.6       0.9   104.9
+K1-v70/TVQ-BYPASS   TVQ-MAODV   10   61.37     257.8    7.80     2765     16.4       0.0   111.0
+K1-v70/TVQ-GREEDY   TVQ-MAODV   10   72.39     153.1    3.68     1538     15.9       3.9    77.3
+K1-v70/TVQ-noR1     TVQ-MAODV   10   64.17     236.8    6.95     2577     17.2       0.8   107.2
+K1-v70/TVQ-noR2     TVQ-MAODV   10   72.28     162.3    3.72     1549     15.6       0.8    78.9
+K1-v70/TVQ-noR3     TVQ-MAODV   10   60.44     249.5    8.99     3071     15.5       1.0   114.5
+K1-v70/TVQ-noR4     TVQ-MAODV   10   65.47     188.6    6.56     2481     17.7       1.0   103.5
+K2-v10/AOMDV        AOMDV       10   43.60     205.7   12.47     3029      9.3       0.0   103.7
+K2-v10/AOMDV+R3R4   AOMDV       10   45.66     259.1    9.67     2527      9.3       0.0   100.2
+K2-v10/HQA-R        HQA-R       10   44.19     200.0   12.35     3037      8.4       2.9   117.9
+K2-v10/QMAODV       QMAODV      10   44.54     196.8   12.08     2995      8.5       3.6   107.1
+K2-v10/TVQ          TVQ-MAODV   10   37.81     358.2   16.62     3610      8.7       0.2   127.7
+K2-v10/TVQ-BYPASS   TVQ-MAODV   10   37.96     356.9   16.58     3618      8.3       0.0   127.5
+K2-v10/TVQ-GREEDY   TVQ-MAODV   10   46.40     268.5    9.77     2594      8.9       2.7   101.2
+K2-v10/TVQ-noR1     TVQ-MAODV   10   37.80     353.2   16.55     3590      8.4       0.2   123.0
+K2-v10/TVQ-noR2     TVQ-MAODV   10   45.67     262.6    9.80     2572      8.9       0.2    99.3
+K2-v10/TVQ-noR3     TVQ-MAODV   10   36.60     325.2   19.25     3949      8.6       0.1   125.7
+K2-v10/TVQ-noR4     TVQ-MAODV   10   37.95     289.8   16.37     3572      8.9       0.1   125.0
+K2-v40/AOMDV        AOMDV       10   39.87     236.8   14.70     3295      8.6       0.0   111.8
+K2-v40/AOMDV+R3R4   AOMDV       10   41.90     304.3   11.40     2750      8.8       0.0   102.3
+K2-v40/HQA-R        HQA-R       10   41.04     233.8   14.30     3294      8.0       2.7   110.0
+K2-v40/QMAODV       QMAODV      10   41.16     242.0   14.05     3253      8.2       3.5   108.3
+K2-v40/TVQ          TVQ-MAODV   10   34.32     400.8   18.75     3707      8.0       0.1   129.2
+K2-v40/TVQ-BYPASS   TVQ-MAODV   10   35.13     388.5   18.31     3708      8.0       0.0   125.5
+K2-v40/TVQ-GREEDY   TVQ-MAODV   10   42.44     303.1   11.37     2777      8.2       2.6   104.2
+K2-v40/TVQ-noR1     TVQ-MAODV   10   34.68     395.8   18.67     3724      8.0       0.1   126.9
+K2-v40/TVQ-noR2     TVQ-MAODV   10   41.91     317.6   11.63     2804      8.7       0.1   105.6
+K2-v40/TVQ-noR3     TVQ-MAODV   10   33.52     359.9   22.00     4161      8.0       0.1   130.1
+K2-v40/TVQ-noR4     TVQ-MAODV   10   35.13     321.0   18.23     3694      8.5       0.1   123.6
+K2-v70/AOMDV        AOMDV       10   40.28     248.3   14.35     3245      8.4       0.0   107.1
+K2-v70/AOMDV+R3R4   AOMDV       10   41.75     331.4   11.66     2805      8.5       0.0    94.1
+K2-v70/HQA-R        HQA-R       10   40.97     241.6   14.11     3247      8.1       2.8   109.3
+K2-v70/QMAODV       QMAODV      10   41.20     237.4   14.19     3281      8.2       3.6   108.4
+K2-v70/TVQ          TVQ-MAODV   10   34.85     400.1   18.42     3695      7.7       0.1   125.5
+K2-v70/TVQ-BYPASS   TVQ-MAODV   10   34.52     401.8   18.72     3720      7.9       0.0   127.1
+K2-v70/TVQ-GREEDY   TVQ-MAODV   10   42.08     323.5   11.53     2792      8.0       2.6   105.3
+K2-v70/TVQ-noR1     TVQ-MAODV   10   34.71     402.4   18.49     3693      8.0       0.1   127.4
+K2-v70/TVQ-noR2     TVQ-MAODV   10   42.11     318.2   11.44     2774      8.4       0.1   109.2
+K2-v70/TVQ-noR3     TVQ-MAODV   10   33.23     379.1   22.20     4158      7.9       0.1   130.4
+K2-v70/TVQ-noR4     TVQ-MAODV   10   35.35     327.8   18.06     3680      8.5       0.1   125.0
+
+Screening: mean over K0/K1/K2 x vmax 10/40/70 x 10 seeds; delta = variant - TVQ-MAODV (paired)
+variant         n    PDR%    dPDR  wins losses  delay ms  ctrl kB
+AOMDV          90   67.10    1.87    55     35     137.7     1931
+QMAODV         90   67.72    2.49    54     36     139.1     1939
+HQA-R          90   67.60    2.36    54     36     138.5     1938
+TVQ            90   65.23    0.00     0      0     210.0     2265
+TVQ-noR1       90   65.25    0.01    45     45     207.3     2257
+TVQ-noR2       90   69.54    4.31    63     27     157.1     1544
+TVQ-noR3       90   63.49   -1.74    14     76     205.9     2587
+TVQ-noR4       90   65.31    0.08    47     43     169.9     2232
+TVQ-GREEDY     90   69.75    4.52    62     28     156.3     1542
+TVQ-BYPASS     90   64.19   -1.05    37     53     219.0     2575
+AOMDV+R3R4     90   69.24    4.01    63     27     157.5     1539
+
+PDR (%) per condition
+condition        AOMDV      QMAODV       HQA-R         TVQ    TVQ-noR1    TVQ-noR2    TVQ-noR3    TVQ-noR4  TVQ-GREEDY  TVQ-BYPASS  AOMDV+R3R4
+K0-v10           94.25       94.58       94.44       95.23       95.39       94.69       95.10       94.73       93.80       94.97       94.81
+K0-v40           91.77       91.66       91.47       93.45       93.34       91.31       93.04       92.36       91.79       93.42       90.63
+K0-v70           88.87       89.71       89.49       91.99       92.37       90.44       91.99       90.38       90.11       92.17       90.14
+K1-v10           70.71       70.96       70.49       70.59       69.50       74.98       66.46       70.31       75.64       65.45       75.28
+K1-v40           67.25       68.30       68.09       65.14       65.25       72.46       61.03       66.14       73.12       62.66       72.06
+K1-v70           67.34       67.37       68.20       63.70       64.17       72.28       60.44       65.47       72.39       61.37       70.93
+K2-v10           43.60       44.54       44.19       37.81       37.80       45.67       36.60       37.95       46.40       37.96       45.66
+K2-v40           39.87       41.16       41.04       34.32       34.68       41.91       33.52       35.13       42.44       35.13       41.90
+K2-v70           40.28       41.20       40.97       34.85       34.71       42.11       33.23       35.35       42.08       34.52       41.75
+
+TVQ-MAODV internals per condition (TVI, time share of the modes, events per run)
+condition     TVI  GREEDY  EXPLORE  BYPASS  switch refresh  repair  rep.ok salvage
+K0-v10      0.068    0.60     0.30    0.10     630     252     144     134      42
+K0-v40      0.112    0.26     0.48    0.27     787     667     309     284     149
+K0-v70      0.143    0.13     0.42    0.45     718    1083     427     388     226
+K1-v10      0.159    0.11     0.34    0.55     549    1238    1333    1110     690
+K1-v40      0.183    0.05     0.26    0.69     535    1556    1656    1358     890
+K1-v70      0.208    0.03     0.18    0.80     419    1756    1787    1450     998
+K2-v10      0.267    0.01     0.06    0.93     138    2049    2713    2030    1388
+K2-v40      0.285    0.00     0.04    0.96     103    2071    2935    2155    1594
+K2-v70      0.295    0.00     0.03    0.97      88    2088    3020    2212    1614
+
+== end 2026-12-29 16:18:32, exit code 0

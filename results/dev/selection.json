@@ -1,0 +1,23 @@
+{
+ "selected": "SA-A",
+ "protocol": "H-SAQMAODV",
+ "routingAttrs": "ProactiveRefresh=false",
+ "rule": "highest mean PDR over the 90 runs of each\n    candidate (S1, K0/K1/K2 x vmax 10/40/70, seeds 601-610); candidates within 0.3 points of the best are ranked by\n    mean end-to-end delay (lowest first).",
+ "stats": {
+  "SA-A": {
+   "pdr": 70.91858,
+   "delay_ms": 120.50098111111112,
+   "routingAttrs": "ProactiveRefresh=false"
+  },
+  "SA-B": {
+   "pdr": 70.9953111111111,
+   "delay_ms": 126.90902666666666,
+   "routingAttrs": ""
+  },
+  "SA-C": {
+   "pdr": 71.00005555555555,
+   "delay_ms": 123.10361444444445,
+   "routingAttrs": "RefreshAckThreshold=0.97"
+  }
+ }
+}
