@@ -1,0 +1,195 @@
+== stage supp, start 2026-12-31 08:39:46, host ns3-uav.us-central1-a.c.project-47721289-7bdf-497d-8e8.internal, user thayhiendaytoan, 8 CPU
+== repo commit 10251da Supplementary stage supp (single path with repair, ARP sensitivity, path limit, Gauss-Markov mobility); design Section 7.2
+== link modules and scratch files
+== build (-j 8)
+[0/2] Re-checking globbed directories...
+ninja: no work to do.
+Finished executing the following commands:
+/usr/bin/cmake --build /home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/cmake-cache -j 7 --target scratch_hsaqmaodv-sim
+-rwxrwxr-x 1 thayhiendaytoan thayhiendaytoan 569616 Dec 30 11:30 /home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/build/scratch/ns3.48-hsaqmaodv-sim-optimized
+ok     --protocol=AOMDV --routingAttrs=MaxPaths=1
+ok     --protocol=AOMDV --routingAttrs=MaxPaths=1;LocalRepair=true
+ok     --protocol=AODV
+ok     --protocol=AOMDV
+ok     --protocol=PMAODV
+ok     --protocol=QMAODV
+ok     --protocol=HQA-R
+ok     --protocol=H-SAQMAODV
+ok     --protocol=H-SAQMAODV --routingAttrs=ProactiveRefresh=true;RefreshHoldoff=2s;RefreshTvi=0.10;RefreshAckThreshold=0.95
+ok     --protocol=AOMDV --routingAttrs=MaxPaths=2
+ok     --protocol=QMAODV --routingAttrs=MaxPaths=2
+ok     --protocol=H-SAQMAODV --routingAttrs=MaxPaths=2
+ok     --protocol=AOMDV --routingAttrs=MaxPaths=5
+ok     --protocol=QMAODV --routingAttrs=MaxPaths=5
+ok     --protocol=H-SAQMAODV --routingAttrs=MaxPaths=5
+ok     --protocol=AODV
+ok     --protocol=AOMDV
+ok     --protocol=PMAODV
+ok     --protocol=QMAODV
+ok     --protocol=HQA-R
+ok     --protocol=H-SAQMAODV
+ok     --protocol=H-SAQMAODV --routingAttrs=ProactiveRefresh=true;RefreshHoldoff=2s;RefreshTvi=0.10;RefreshAckThreshold=0.95
+preflight: 22/22 configurations ok
+stage supp: 1710 runs, 0 done
+[08:45:37] 85/1710 done, 0 failed, elapsed 5.4 min
+[08:51:34] 170/1710 done, 0 failed, elapsed 11.4 min
+[09:05:05] 255/1710 done, 0 failed, elapsed 24.9 min
+[09:19:58] 340/1710 done, 0 failed, elapsed 39.8 min
+[09:37:29] 425/1710 done, 0 failed, elapsed 57.3 min
+[09:57:19] 510/1710 done, 0 failed, elapsed 77.1 min
+[10:14:27] 595/1710 done, 0 failed, elapsed 94.2 min
+[10:29:12] 680/1710 done, 0 failed, elapsed 109.0 min
+[10:45:28] 765/1710 done, 0 failed, elapsed 125.3 min
+[11:05:35] 850/1710 done, 0 failed, elapsed 145.4 min
+[11:23:41] 935/1710 done, 0 failed, elapsed 163.5 min
+[11:31:15] 1020/1710 done, 0 failed, elapsed 171.0 min
+[11:36:54] 1105/1710 done, 0 failed, elapsed 176.7 min
+[11:46:57] 1190/1710 done, 0 failed, elapsed 186.7 min
+[12:00:38] 1275/1710 done, 0 failed, elapsed 200.4 min
+[12:16:49] 1360/1710 done, 0 failed, elapsed 216.6 min
+[12:35:57] 1445/1710 done, 0 failed, elapsed 235.7 min
+[12:50:08] 1530/1710 done, 0 failed, elapsed 249.9 min
+[12:59:40] 1615/1710 done, 0 failed, elapsed 259.5 min
+[13:14:28] 1700/1710 done, 0 failed, elapsed 274.3 min
+[13:15:38] 1710/1710 done, 0 failed, elapsed 275.4 min
+stage supp: 1710 runs, commit(s) ['10251da']
+failed runs: 0
+
+condition           protocol     n    PDR%  delay ms     NRL  ctrl kB  choice% off-head%  wall s
+K0-gm40/AODV        AODV        10   78.88     202.4    3.06     1195      nan       nan    37.2
+K0-gm40/AOMDV       AOMDV       10   82.50     181.9    1.84      865      9.7       0.0    30.9
+K0-gm40/H-SAQMAODV  H-SAQMAODV  10   81.24     157.9    1.43      668      9.6       1.2    29.0
+K0-gm40/H-SAQMAODV+ARH-SAQMAODV  10   83.02     176.4    1.96      939     14.0       2.6    33.1
+K0-gm40/HQA-R       HQA-R       10   82.39     183.5    1.84      862      9.2       2.5    31.3
+K0-gm40/PMAODV      PMAODV      10   82.39     182.7    1.86      874      9.6       5.3    31.9
+K0-gm40/QMAODV      QMAODV      10   82.78     179.3    1.81      852      9.6       3.6    32.0
+K0-v10-mp2/AOMDV    AOMDV       10   94.29      24.3    0.86      466     11.5       0.0    27.1
+K0-v10-mp2/H-SAQMAODVH-SAQMAODV  10   94.70      21.9    0.73      404     10.0       1.0    26.7
+K0-v10-mp2/QMAODV   QMAODV      10   94.57      23.8    0.84      457     13.0       4.9    26.9
+K0-v10-mp5/AOMDV    AOMDV       10   94.40      22.8    0.84      457     11.6       0.0    26.9
+K0-v10-mp5/H-SAQMAODVH-SAQMAODV  10   94.35      18.8    0.73      402     11.0       1.4    32.0
+K0-v10-mp5/QMAODV   QMAODV      10   94.68      23.6    0.85      462     14.5       5.8    28.3
+K0-v10/SP           AOMDV       30   94.06      27.7    0.96      519      0.0       0.0    28.9
+K0-v10/SP+R3        AOMDV       30   94.20      23.3    0.78      424      0.0       0.0    27.5
+K0-v40-mp2/AOMDV    AOMDV       10   91.59      43.6    1.17      613     14.6       0.0    37.7
+K0-v40-mp2/H-SAQMAODVH-SAQMAODV  10   90.72      41.6    0.95      499     13.8       1.8    29.0
+K0-v40-mp2/QMAODV   QMAODV      10   91.88      45.0    1.16      610     14.4       5.1    32.9
+K0-v40-mp5/AOMDV    AOMDV       10   91.50      40.8    1.15      606     15.4       0.0    29.8
+K0-v40-mp5/H-SAQMAODVH-SAQMAODV  10   90.91      42.1    0.93      492     15.6       2.0    28.6
+K0-v40-mp5/QMAODV   QMAODV      10   91.97      43.3    1.15      607     16.0       6.6    29.9
+K0-v40/SP           AOMDV       30   91.90      49.6    1.37      721      0.0       0.0    31.9
+K0-v40/SP+R3        AOMDV       30   92.01      42.0    1.02      543      0.0       0.0    29.4
+K0-v70-mp2/AOMDV    AOMDV       10   89.56      63.7    1.43      731     15.6       0.0    32.4
+K0-v70-mp2/H-SAQMAODVH-SAQMAODV  10   89.49      51.7    1.11      579     16.0       2.3    30.0
+K0-v70-mp2/QMAODV   QMAODV      10   90.35      56.5    1.40      723     15.3       5.5    32.4
+K0-v70-mp5/AOMDV    AOMDV       10   89.56      59.4    1.38      705     16.7       0.0    31.4
+K0-v70-mp5/H-SAQMAODVH-SAQMAODV  10   88.33      51.4    1.10      565     17.0       2.6    30.0
+K0-v70-mp5/QMAODV   QMAODV      10   89.81      60.6    1.37      703     16.6       6.8    31.8
+K0-v70/SP           AOMDV       30   90.60      61.0    1.66      859      0.0       0.0    34.2
+K0-v70/SP+R3        AOMDV       30   90.46      49.1    1.22      642      0.0       0.0    35.1
+K1-gm40/AODV        AODV        10   36.21     239.9   14.58     2610      nan       nan    85.8
+K1-gm40/AOMDV       AOMDV       10   53.05     259.3    7.50     2222      8.3       0.0    69.3
+K1-gm40/H-SAQMAODV  H-SAQMAODV  10   56.45     183.8    4.50     1445      8.6       1.8    64.4
+K1-gm40/H-SAQMAODV+ARH-SAQMAODV  10   56.63     203.1    4.93     1591      9.2       1.9    68.9
+K1-gm40/HQA-R       HQA-R       10   53.74     258.3    7.42     2228      7.8       2.5    68.9
+K1-gm40/PMAODV      PMAODV      10   53.88     258.5    7.52     2255      7.3       4.3    69.9
+K1-gm40/QMAODV      QMAODV      10   53.86     248.2    7.41     2227      7.4       2.8    69.3
+K1-v10-mp2/AOMDV    AOMDV       10   70.75     109.6    4.37     1744     13.9       0.0    74.9
+K1-v10-mp2/H-SAQMAODVH-SAQMAODV  10   76.16      75.1    2.53     1112     13.8       2.9    60.5
+K1-v10-mp2/QMAODV   QMAODV      10   71.23     111.8    4.48     1801     12.4       4.8    74.5
+K1-v10-mp5/AOMDV    AOMDV       10   70.95     108.9    4.41     1765     14.1       0.0    73.1
+K1-v10-mp5/H-SAQMAODVH-SAQMAODV  10   75.58      75.4    2.46     1073     15.1       3.4    58.7
+K1-v10-mp5/QMAODV   QMAODV      10   71.84     113.2    4.39     1784     13.6       5.7    73.8
+K1-v10/SP           AOMDV       30   66.16     136.0    6.06     2258      0.0       0.0    84.9
+K1-v10/SP+R3        AOMDV       30   72.76      95.5    3.32     1390      0.0       0.0    68.7
+K1-v40-arp1/AODV    AODV        10   43.26     237.8   20.56     4393      nan       nan   151.3
+K1-v40-arp1/AOMDV   AOMDV       10   68.63     146.3    5.53     2135     14.9       0.0    84.3
+K1-v40-arp1/H-SAQMAODVH-SAQMAODV  10   75.33     111.4    3.16     1373     16.1       3.8    68.9
+K1-v40-arp1/H-SAQMAODV+ARH-SAQMAODV  10   73.92     116.8    3.71     1586     16.6       4.1    76.5
+K1-v40-arp1/HQA-R   HQA-R       10   68.63     143.7    5.62     2174     13.6       4.6    85.2
+K1-v40-arp1/PMAODV  PMAODV      10   68.94     152.0    5.52     2150     13.2       7.9    83.3
+K1-v40-arp1/QMAODV  QMAODV      10   69.13     151.8    5.47     2131     13.8       5.7    83.7
+K1-v40-arp10/AODV   AODV        10   43.14     191.0   18.50     3919      nan       nan   132.9
+K1-v40-arp10/AOMDV  AOMDV       10   67.14     145.5    5.46     2061     14.6       0.0    79.2
+K1-v40-arp10/H-SAQMAODVH-SAQMAODV  10   73.36      93.0    3.06     1296     15.5       3.5    64.8
+K1-v40-arp10/H-SAQMAODV+ARH-SAQMAODV  10   72.62     107.0    3.72     1562     16.6       4.1    74.3
+K1-v40-arp10/HQA-R  HQA-R       10   68.20     140.2    5.51     2113     13.5       4.6    81.1
+K1-v40-arp10/PMAODV PMAODV      10   67.24     134.6    5.42     2054     13.1       7.9    78.8
+K1-v40-arp10/QMAODV QMAODV      10   67.70     149.6    5.52     2107     13.6       5.7    80.7
+K1-v40-arp30/AODV   AODV        10   42.17     143.3   14.70     3055      nan       nan   107.8
+K1-v40-arp30/AOMDV  AOMDV       10   62.61     137.3    5.47     1934     14.3       0.0    74.0
+K1-v40-arp30/H-SAQMAODVH-SAQMAODV  10   67.32      88.0    3.08     1198     14.7       3.3    60.1
+K1-v40-arp30/H-SAQMAODV+ARH-SAQMAODV  10   66.89      97.4    3.81     1471     16.2       4.3    69.2
+K1-v40-arp30/HQA-R  HQA-R       10   63.16     121.9    5.50     1956     13.4       4.6    74.3
+K1-v40-arp30/PMAODV PMAODV      10   63.53     129.7    5.50     1973     12.8       7.6    74.6
+K1-v40-arp30/QMAODV QMAODV      10   62.73     126.5    5.24     1855     13.4       5.5    72.0
+K1-v40-mp2/AOMDV    AOMDV       10   67.03     143.0    5.72     2157     13.4       0.0    82.6
+K1-v40-mp2/H-SAQMAODVH-SAQMAODV  10   74.29     102.6    3.17     1359     14.6       3.1    68.3
+K1-v40-mp2/QMAODV   QMAODV      10   68.22     146.9    5.51     2121     12.2       4.8    82.0
+K1-v40-mp5/AOMDV    AOMDV       10   68.35     152.6    5.47     2107     14.8       0.0    82.3
+K1-v40-mp5/H-SAQMAODVH-SAQMAODV  10   74.21     107.1    3.15     1348     15.6       3.7    69.6
+K1-v40-mp5/QMAODV   QMAODV      10   68.78     148.6    5.46     2118     13.5       5.7    83.6
+K1-v40/SP           AOMDV       30   64.81     168.8    6.95     2538      0.0       0.0    92.0
+K1-v40/SP+R3        AOMDV       30   71.69     120.1    3.88     1605      0.0       0.0    73.8
+K1-v70-mp2/AOMDV    AOMDV       10   67.66     167.7    5.72     2173     13.6       0.0    84.9
+K1-v70-mp2/H-SAQMAODVH-SAQMAODV  10   73.47     115.9    3.50     1481     14.5       3.4    74.8
+K1-v70-mp2/QMAODV   QMAODV      10   67.86     168.5    5.87     2238     12.4       4.8    87.4
+K1-v70-mp5/AOMDV    AOMDV       10   67.57     157.6    5.70     2165     15.3       0.0    86.8
+K1-v70-mp5/H-SAQMAODVH-SAQMAODV  10   73.59     112.8    3.32     1409     16.1       3.8    70.8
+K1-v70-mp5/QMAODV   QMAODV      10   68.26     161.6    5.75     2203     13.7       5.8    86.6
+K1-v70/SP           AOMDV       30   64.42     186.6    7.28     2631      0.0       0.0    98.0
+K1-v70/SP+R3        AOMDV       30   71.14     139.9    4.26     1745      0.0       0.0    80.0
+K2-gm40/AODV        AODV        10   19.16     283.8   47.67     4548      nan       nan   126.3
+K2-gm40/AOMDV       AOMDV       10   33.25     246.4   16.92     3142      5.4       0.0    82.4
+K2-gm40/H-SAQMAODV  H-SAQMAODV  10   37.13     252.7   11.29     2392      5.9       1.7    73.5
+K2-gm40/H-SAQMAODV+ARH-SAQMAODV  10   36.96     248.6   11.50     2436      5.8       1.7    68.8
+K2-gm40/HQA-R       HQA-R       10   33.22     256.3   16.97     3154      5.2       1.9    82.3
+K2-gm40/PMAODV      PMAODV      10   33.66     250.9   16.55     3114      5.0       2.9    83.4
+K2-gm40/QMAODV      QMAODV      10   33.25     259.1   17.19     3193      5.0       2.2    84.4
+K2-v10-mp2/AOMDV    AOMDV       10   44.44     193.9   11.94     2982      9.2       0.0   103.9
+K2-v10-mp2/H-SAQMAODVH-SAQMAODV  10   48.95     198.4    8.69     2454      9.2       2.7    94.5
+K2-v10-mp2/QMAODV   QMAODV      10   45.00     191.1   11.88     3010      8.4       3.5   104.1
+K2-v10-mp5/AOMDV    AOMDV       10   44.64     200.0   11.88     2980      9.3       0.0   104.4
+K2-v10-mp5/H-SAQMAODVH-SAQMAODV  10   48.84     195.7    8.63     2429      9.8       3.1    97.2
+K2-v10-mp5/QMAODV   QMAODV      10   45.64     193.7   11.83     3037      8.8       4.0   113.1
+K2-v10/SP           AOMDV       30   41.23     215.7   14.38     3329      0.0       0.0   107.4
+K2-v10/SP+R3        AOMDV       30   44.91     219.6   10.48     2708      0.0       0.0    97.4
+K2-v40-arp1/AODV    AODV        10   18.86     434.2   72.31     6905      nan       nan   187.5
+K2-v40-arp1/AOMDV   AOMDV       10   40.05     254.8   14.76     3315      8.8       0.0   108.2
+K2-v40-arp1/H-SAQMAODVH-SAQMAODV  10   44.30     259.1   10.72     2735      8.9       2.7   101.7
+K2-v40-arp1/H-SAQMAODV+ARH-SAQMAODV  10   43.53     256.3   11.18     2800      8.7       2.8   104.2
+K2-v40-arp1/HQA-R   HQA-R       10   40.78     252.8   14.65     3347      8.1       2.6   109.1
+K2-v40-arp1/PMAODV  PMAODV      10   40.57     251.1   14.76     3357      7.8       4.6   108.7
+K2-v40-arp1/QMAODV  QMAODV      10   40.66     245.7   14.67     3344      8.0       3.5   108.9
+K2-v40-arp10/AODV   AODV        10   20.07     365.2   63.11     6397      nan       nan   171.3
+K2-v40-arp10/AOMDV  AOMDV       10   40.17     225.5   14.27     3224      9.0       0.0   103.3
+K2-v40-arp10/H-SAQMAODVH-SAQMAODV  10   44.01     224.9   10.43     2642      8.8       2.8    97.2
+K2-v40-arp10/H-SAQMAODV+ARH-SAQMAODV  10   43.41     236.8   10.95     2732      9.0       2.8   100.0
+K2-v40-arp10/HQA-R  HQA-R       10   41.21     215.9   13.73     3178      8.5       2.8   105.3
+K2-v40-arp10/PMAODV PMAODV      10   40.56     228.1   14.24     3248      8.0       4.7   105.1
+K2-v40-arp10/QMAODV QMAODV      10   41.18     218.1   13.88     3205      8.3       3.6   103.3
+K2-v40-arp30/AODV   AODV        10   19.86     271.5   53.94     5375      nan       nan   151.2
+K2-v40-arp30/AOMDV  AOMDV       10   38.02     186.6   13.83     2957      9.1       0.0    93.9
+K2-v40-arp30/H-SAQMAODVH-SAQMAODV  10   39.68     171.7   10.43     2388      9.3       3.0    83.7
+K2-v40-arp30/H-SAQMAODV+ARH-SAQMAODV  10   40.52     179.3   10.50     2457      9.5       3.1    87.0
+K2-v40-arp30/HQA-R  HQA-R       10   37.54     175.6   13.77     2908      8.7       2.9    90.5
+K2-v40-arp30/PMAODV PMAODV      10   37.53     173.9   13.85     2922      8.4       4.9    91.3
+K2-v40-arp30/QMAODV QMAODV      10   37.55     173.1   13.55     2860      8.5       3.7    89.9
+K2-v40-mp2/AOMDV    AOMDV       10   39.93     239.2   14.66     3286      8.1       0.0   109.7
+K2-v40-mp2/H-SAQMAODVH-SAQMAODV  10   43.79     237.7   10.85     2735      8.1       2.5   101.5
+K2-v40-mp2/QMAODV   QMAODV      10   40.70     237.8   14.27     3264      7.8       3.2   109.5
+K2-v40-mp5/AOMDV    AOMDV       10   40.17     232.5   14.50     3266      8.8       0.0   106.0
+K2-v40-mp5/H-SAQMAODVH-SAQMAODV  10   44.32     244.6   10.55     2696      8.9       2.7   112.8
+K2-v40-mp5/QMAODV   QMAODV      10   41.20     230.5   14.11     3261      8.1       3.6   109.1
+K2-v40/SP           AOMDV       30   39.14     248.3   15.94     3501      0.0       0.0   111.9
+K2-v40/SP+R3        AOMDV       30   42.14     256.2   11.95     2900      0.0       0.0   105.1
+K2-v70-mp2/AOMDV    AOMDV       10   39.82     260.4   15.02     3339      8.0       0.0   113.4
+K2-v70-mp2/H-SAQMAODVH-SAQMAODV  10   43.41     247.8   11.03     2753      8.3       2.4   105.9
+K2-v70-mp2/QMAODV   QMAODV      10   40.87     250.6   14.57     3327      7.6       3.2   118.1
+K2-v70-mp5/AOMDV    AOMDV       10   40.16     248.2   14.72     3303      8.6       0.0   108.9
+K2-v70-mp5/H-SAQMAODVH-SAQMAODV  10   43.57     257.6   11.03     2761      8.9       2.8   105.2
+K2-v70-mp5/QMAODV   QMAODV      10   41.10     242.4   14.57     3344      8.1       3.6   111.5
+K2-v70/SP           AOMDV       30   38.53     260.1   16.49     3557      0.0       0.0   113.7
+K2-v70/SP+R3        AOMDV       30   41.37     272.5   12.45     2965      0.0       0.0   105.6
+
+== end 2026-12-31 13:15:39, exit code 0

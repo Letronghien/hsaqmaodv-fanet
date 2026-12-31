@@ -53,7 +53,7 @@ SEEDS = {"check": range(901, 903), "arp": range(801, 806), "screen": range(501, 
          "screen3": range(501, 511), "screen4": range(501, 511), "screen5": range(501, 511),
          "dev": range(601, 611),
          "test-t1": range(701, 731), "test-t4": range(701, 731), "test-t2": range(701, 711),
-         "test-t3": range(701, 711)}
+         "test-t3": range(701, 711), "supp": range(701, 731)}
 ARP_VALUES = (0, 0.5, 1, 2, 5, 10)  # ArpCache::DeadTimeout (s); 0 = ns-3 default (100 s)
 COMMON = {"hello": 1, "arpDead": 5}  # fixed for every stage after "arp" (docs/DESIGN.md, Section 5)
 SCREEN_VARIANTS = [  # (name, preset, extra routing attributes)
@@ -177,6 +177,33 @@ def runs_of(stage):
                 for name, proto, ra in TEST_PROTOCOLS:
                     R.append((proto, f"{k}-L{load}/{name}",
                               {**S1, **CHANNELS[k], "vmax": 40, "totalLoad": kbps(load), **COMMON}, ra))
+    elif stage == "supp":
+        # supplementary experiments after the test (docs/DESIGN.md, Section 7.2); frozen code, no tuning
+        R = []
+        for k in ("K0", "K1", "K2"):  # S1: single-path core (AODV-like) without and with local repair, 30 seeds
+            for v in (10, 40, 70):
+                for name, ra in (("SP", "MaxPaths=1"), ("SP+R3", "MaxPaths=1;LocalRepair=true")):
+                    for sd in range(701, 731):
+                        R.append(("AOMDV", f"{k}-v{v}/{name}", {**S1, **CHANNELS[k], "vmax": v, **COMMON}, ra, sd))
+        for k in ("K1", "K2"):  # S2: ARP DeadTimeout sensitivity (5 s is in T1), 10 seeds
+            for a in (1, 10, 30):
+                for name, proto, ra in TEST_PROTOCOLS:
+                    for sd in range(701, 711):
+                        R.append((proto, f"{k}-v40-arp{a}/{name}", {**S1, **CHANNELS[k], "vmax": 40, **COMMON,
+                                                                     "arpDead": a}, ra, sd))
+        for k in ("K0", "K1", "K2"):  # S3: maximum number of paths (3 is in T1), 10 seeds
+            for v in (10, 40, 70):
+                for m in (2, 5):
+                    for name, proto in (("AOMDV", "AOMDV"), ("QMAODV", "QMAODV"), ("H-SAQMAODV", "H-SAQMAODV")):
+                        for sd in range(701, 711):
+                            R.append((proto, f"{k}-v{v}-mp{m}/{name}", {**S1, **CHANNELS[k], "vmax": v, **COMMON},
+                                      f"MaxPaths={m}", sd))
+        for k in ("K0", "K1", "K2"):  # S4: 3-D Gauss-Markov mobility, mean speed U[5, 40] m/s, 10 seeds
+            for name, proto, ra in TEST_PROTOCOLS:
+                for sd in range(701, 711):
+                    R.append((proto, f"{k}-gm40/{name}", {**S1, **CHANNELS[k], "vmax": 40, "mobility": "gm", **COMMON},
+                              ra, sd))
+        return R
     elif stage == "dev":
         for k in ("K0", "K1", "K2"):
             for v in (10, 40, 70):
@@ -553,9 +580,9 @@ def preflight(stage, jobs):
     itself: a configuration that crashes or prints no result stops the stage early (and saves VM time)."""
     seen, tasks = set(), []
     for p, lab, prm, ra, _ in runs_of(stage):
-        if (p, ra) in seen:
+        if (p, ra, prm.get("mobility")) in seen:
             continue
-        seen.add((p, ra))
+        seen.add((p, ra, prm.get("mobility")))
         tasks.append(cmd_of(p, {**prm, "simTime": 40, "warmup": 10}, ra, 999))
     bad = []
 

@@ -34,6 +34,7 @@ Screening, selection and test use disjoint seeds; the configuration was frozen b
 | `screen` ... `screen5` | 501-510 | screening of the mechanisms (DESIGN.md, Sections 6.1-6.10) |
 | `dev` | 601-610 | selection among three declared candidates (Section 6.11-6.12) |
 | `test-t1` ... `test-t4` | 701-730 / 701-710 | results of the manuscript (Section 7) |
+| `supp` | 701-730 / 701-710 | supplementary controls and robustness checks after the test, frozen code (Section 7.2) |
 
 During screening the protocol was called TVQ-MAODV; the labels of those rounds are kept as recorded. The code in this
 repository is identical to the frozen configuration used for the test stages (development commit `d72d4be`).
@@ -42,7 +43,9 @@ repository is identical to the frozen configuration used for the test stages (de
 
 ```bash
 pip install numpy scipy matplotlib
-python3 tools/paper/stats.py results/
+python3 tools/paper/stats.py results/      # Tables 4-6
+python3 tools/paper/stats2.py results/     # seed-level tests, TOST, delay percentiles, density diagnostics
+python3 tools/paper/supp.py results/       # supplementary experiments
 python3 tools/paper/figs.py results/ .
 ```
 

@@ -519,6 +519,29 @@ at 70 UAVs even on K0, 15 %.)
 **T3, offered load (seeds 701-710).** H-SAQMAODV minus: AOMDV +2.25, PMAODV +1.64, HQA-R +1.42, QMAODV +1.32 (Holm
 p < 0.004); largest on K2 at 100 kbit/s (+4.1 vs QMAODV); on K0 at 500 kbit/s -0.5 vs QMAODV.
 
+### 7.2 Supplementary experiments (after the test; frozen code, declared before the run, no tuning)
+
+Motivated by an internal review of the manuscript. Stage `supp`, 1710 runs, same S1 settings as T1 unless stated.
+
+| Group | Question | Conditions | Configurations | Seeds | Runs |
+|---|---|---|---|---|---|
+| S1 | fair single-path baseline with repair | K0/K1/K2 x vmax 10/40/70 | single-path core (AOMDV, `MaxPaths=1`) without and with local repair | 701-730 | 540 |
+| S2 | sensitivity to the ARP dead timeout | K1, K2, vmax 40; DeadTimeout 1, 10, 30 s (5 s from T1) | the seven T1 configurations | 701-710 | 420 |
+| S3 | dependence of the route-choice share on the path limit | K0/K1/K2 x vmax 10/40/70; `MaxPaths` 2, 5 (3 from T1) | AOMDV, QMAODV, H-SAQMAODV | 701-710 | 540 |
+| S4 | second mobility model | 3-D Gauss-Markov (alpha 0.85, mean speed U[5, 40] m/s), K0/K1/K2 | the seven T1 configurations | 701-710 | 210 |
+
+These results are reported as robustness checks; the selected configuration and the T1-T4 results are unchanged.
+
+**Results (1710 runs, commit 10251da; no failed run).**
+- S1: single-path core minus ns-3 AODV +13.25 ± 0.31 (implementation difference, not multipath); AOMDV minus single path
+  +1.59 ± 0.11; repair on a single path +3.32 ± 0.16 (K1 +6.73); single path with repair minus QMAODV +1.26;
+  H-SAQMAODV minus single path with repair +1.36 ± 0.16 (K0 -1.01, K1 +2.35, K2 +2.73).
+- S2: ranking unchanged for DeadTimeout 1-30 s (at 30 s +AR and H-SAQMAODV swap the first two places); H-SAQMAODV minus
+  QMAODV 4.9 / 4.9 / 4.2 / 3.4 points at 1 / 5 / 10 / 30 s (K1/K2, vmax 40).
+- S3: share of decisions with an alternative path 11.8-13.3 % for MaxPaths 2, 3, 5; H-SAQMAODV minus QMAODV 2.70 / 2.51 /
+  2.27 points.
+- S4: Gauss-Markov: H-SAQMAODV minus QMAODV +1.64 ± 0.69 (K0 -1.54, K1 +2.58, K2 +3.88); +AR minus H-SAQMAODV on K0 +1.78.
+
 ## 8. Related work to be distinguished
 
 - HQA (Sun et al., 2025): infers instability from fluctuations of the Q values (Bayesian model, MCMC); H-SAQMAODV

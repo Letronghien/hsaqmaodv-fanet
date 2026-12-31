@@ -1,10 +1,6 @@
-"""Statistics reported in the manuscript (Tables 4-6, Sections 4.1-4.5) from results/test-*/runs.csv.
-
-  python3 tools/paper/stats.py results/
-"""
 import csv,statistics as st,math,json,sys
 from scipy.stats import wilcoxon, t as tdist
-B=sys.argv[1].rstrip('/')+'/'  # results directory
+B=sys.argv[1].rstrip('/')+'/'
 def load(s): return [r for r in csv.DictReader(open(B+s+'/runs.csv')) if r.get('pdr')]
 T1=load('test-t1'); T4=load('test-t4'); T2=load('test-t2'); T3=load('test-t3')
 cond=lambda r:r['label'].split('/')[0]; var=lambda r:r['label'].split('/')[1]
