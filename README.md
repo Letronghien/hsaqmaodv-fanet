@@ -22,6 +22,7 @@ Simulator: ns-3.48. Licence: GPL-2.0 (the multipath core derives from the ns-3 A
 | `results/<stage>/` | `runs.csv` (one line per run), `summary.txt`, `stage.log` of every stage |
 | `results/raw/` | archives of the raw simulator outputs of every stage |
 | `results/selection.json` | configuration selected in the DEV stage |
+| `results/manifest.csv` | one line per run of every stage (stage, label, protocol, seed, attributes, commit, exit code, PDR) |
 | `docs/DESIGN.md` | protocol and evaluation design, screening and selection decisions, results |
 
 ## Evaluation stages and seeds
