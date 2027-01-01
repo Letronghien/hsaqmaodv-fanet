@@ -5,7 +5,7 @@ authors:
   - family-names: Le
     given-names: Trong-Hien
     affiliation: "Industrial University of Ho Chi Minh City"
-version: "1.1"
-date-released: 2026-12-31
+version: "1.2"
+date-released: 2027-01-01
 license: GPL-2.0-only
 keywords: [FANET, multipath routing, Q-learning, local repair, ns-3, UAV]

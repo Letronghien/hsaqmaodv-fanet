@@ -53,7 +53,8 @@ SEEDS = {"check": range(901, 903), "arp": range(801, 806), "screen": range(501, 
          "screen3": range(501, 511), "screen4": range(501, 511), "screen5": range(501, 511),
          "dev": range(601, 611),
          "test-t1": range(701, 731), "test-t4": range(701, 731), "test-t2": range(701, 711),
-         "test-t3": range(701, 711), "supp": range(701, 731)}
+         "test-t3": range(701, 711), "supp": range(701, 731),
+         "supp2a": range(701, 731), "supp2b": range(711, 731), "supp2c": range(711, 731)}
 ARP_VALUES = (0, 0.5, 1, 2, 5, 10)  # ArpCache::DeadTimeout (s); 0 = ns-3 default (100 s)
 COMMON = {"hello": 1, "arpDead": 5}  # fixed for every stage after "arp" (docs/DESIGN.md, Section 5)
 SCREEN_VARIANTS = [  # (name, preset, extra routing attributes)
@@ -204,6 +205,36 @@ def runs_of(stage):
                     R.append((proto, f"{k}-gm40/{name}", {**S1, **CHANNELS[k], "vmax": 40, "mobility": "gm", **COMMON},
                               ra, sd))
         return R
+    elif stage == "supp2a":
+        # second supplementary set, after an internal review (docs/DESIGN.md, Section 7.3); frozen code, no tuning
+        R = []
+        for k in ("K0", "K1", "K2"):  # E: EWMA link-quality score with local repair (= H-SAQMAODV with Gamma 0)
+            for v in (10, 40, 70):
+                for sd in range(701, 731):
+                    R.append(("H-SAQMAODV", f"{k}-v{v}/EWMA-LR", {**S1, **CHANNELS[k], "vmax": v, **COMMON}, "Gamma=0", sd))
+        for k in ("K1", "K2"):  # A: ARP DeadTimeout 100 s (ns-3 default), K1/K2, vmax 40, 10 seeds
+            for name, proto, ra in TEST_PROTOCOLS:
+                for sd in range(701, 711):
+                    R.append((proto, f"{k}-v40-arp100/{name}", {**S1, **CHANNELS[k], "vmax": 40, **COMMON, "arpDead": 100},
+                              ra, sd))
+        for k in ("K1", "K2"):  # D: controls in the dense networks, 30 seeds
+            for n in (50, 70):
+                for name, proto, ra in (("AOMDV+R3", "AOMDV", "LocalRepair=true"),
+                                        ("H-SAQMAODV-noR3", "H-SAQMAODV", "LocalRepair=false")):
+                    for sd in range(701, 731):
+                        R.append((proto, f"{k}-N{n}/{name}", {**S1, **CHANNELS[k], "vmax": 40, "nUav": n, **COMMON}, ra, sd))
+        return R
+    elif stage == "supp2b":  # density with 20 further seeds (711-730), same design as test-t2
+        for k in ("K0", "K1", "K2"):
+            for n in (50, 70):
+                for name, proto, ra in TEST_PROTOCOLS:
+                    R.append((proto, f"{k}-N{n}/{name}", {**S1, **CHANNELS[k], "vmax": 40, "nUav": n, **COMMON}, ra))
+    elif stage == "supp2c":  # offered load with 20 further seeds (711-730), same design as test-t3
+        for k in ("K0", "K2"):
+            for load in (100, 500):
+                for name, proto, ra in TEST_PROTOCOLS:
+                    R.append((proto, f"{k}-L{load}/{name}",
+                              {**S1, **CHANNELS[k], "vmax": 40, "totalLoad": kbps(load), **COMMON}, ra))
     elif stage == "dev":
         for k in ("K0", "K1", "K2"):
             for v in (10, 40, 70):

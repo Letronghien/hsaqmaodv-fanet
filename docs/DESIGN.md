@@ -542,6 +542,32 @@ These results are reported as robustness checks; the selected configuration and 
   2.27 points.
 - S4: Gauss-Markov: H-SAQMAODV minus QMAODV +1.64 ± 0.69 (K0 -1.54, K1 +2.58, K2 +3.88); +AR minus H-SAQMAODV on K0 +1.78.
 
+### 7.3 Second supplementary set (after two internal reviews; frozen code, declared before the run, no tuning)
+
+| Stage | Group | Question | Conditions | Configurations | Seeds | Runs |
+|---|---|---|---|---|---|---|
+| supp2a | E | does a simple link-quality estimate do as well as Q-learning? | S1, K0/K1/K2 x vmax 10/40/70 | EWMA-LR = H-SAQMAODV with `Gamma=0` (score L <- (1-0.5) L + 0.5 r, same feedback, candidates, repair and expiry) | 701-730 | 270 |
+| supp2a | A | ARP dead timeout at the ns-3 default | K1, K2, vmax 40, DeadTimeout 100 s | the seven T1 configurations | 701-710 | 140 |
+| supp2a | D | does the loss in dense networks come from repair or from greedy selection? | N 50, 70 x K1, K2, vmax 40 | AOMDV+R3, H-SAQMAODV without R3 | 701-730 | 240 |
+| supp2b | - | density with 30 seeds | as test-t2 | the seven | 711-730 (20 new) | 840 |
+| supp2c | - | offered load with 30 seeds | as test-t3 | the seven | 711-730 (20 new) | 560 |
+
+For supp2b and supp2c the 20 new seeds are reported separately and pooled with test-t2/t3 (30 seeds). Reading of group D:
+if AOMDV+R3 also falls behind QMAODV and H-SAQMAODV without R3 does not, the loss is attributed to repair; if H-SAQMAODV
+without R3 also falls behind, to greedy selection without exploration.
+
+**Results of the second supplementary set (2050 runs, commit 4dc1626; no failed run).**
+- E: H-SAQMAODV minus EWMA-LR -0.10 ± 0.20 (90 % interval [-0.27, +0.06], TOST p < 0.001): equivalent; EWMA-LR minus
+  AOMDV+R3 +0.63 ± 0.19. The benefit of the learned values is a link-quality estimate, not the discounted bootstrap.
+- A: ARP 100 s: H-SAQMAODV minus QMAODV +3.5 ± 2.4 (K1/K2, vmax 40, 10 seeds); H-SAQMAODV first.
+- Density, 30 seeds: H-SAQMAODV minus QMAODV -1.86 ± 0.28 (K0 ~0, K1-50 +4.15, K1-70 -5.99, K2-50 -3.57, K2-70 -5.94);
+  the 20 new seeds alone give the same within 0.4 points.
+- D (30 seeds): AOMDV+R3 minus AOMDV -6.60 (K1-70), -3.22 (K2-50), -6.25 (K2-70); H-SAQMAODV without R3 minus QMAODV
+  between -0.27 and +0.65; MAC queue drops rise with repair for both AOMDV and H-SAQMAODV. The loss in dense networks under
+  fading is attributed to local repair (congestion), not to greedy selection.
+- Load, 30 seeds: H-SAQMAODV minus QMAODV +1.31 ± 0.29 (K2-100 +4.14, K2-500 +2.19, K0-100 -0.79, K0-500 -0.33).
+- No data packet dropped for TTL expiry in any run of the core-based protocols (5550 runs in T1-T4, supp, supp2a).
+
 ## 8. Related work to be distinguished
 
 - HQA (Sun et al., 2025): infers instability from fluctuations of the Q values (Bayesian model, MCMC); H-SAQMAODV

@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
 # hsaqmaodv-stage.sh STAGE -- one stage on the VM: build, run, summarise, archive, power off.
-#   STAGE = check | arp | screen | screen2 | screen3 | screen4 | screen5 | dev | test-t1 | test-t4 | test-t2 | test-t3 | supp
+#   STAGE = check | arp | screen | screen2 | screen3 | screen4 | screen5 | dev | test-t1 | test-t4 | test-t2 | test-t3 | supp | supp2a | supp2b | supp2c
 #   NO_POWEROFF=1 keeps the VM on (for a run you watch yourself).
 # The archive ~/hsaqmaodv-STAGE.tgz (fixed name, replaced by a rerun of the stage) holds results/STAGE (raw outputs, runs.csv, summary.txt, stage.log).
 # The VM powers off 2 minutes after the end, also after an error (cancel with: sudo shutdown -c).
 set -uo pipefail
-STAGE=${1:?usage: hsaqmaodv-stage.sh check|arp|screen|screen2|screen3|screen4|screen5|dev|test-t1|test-t4|test-t2|test-t3|supp}
+STAGE=${1:?usage: hsaqmaodv-stage.sh check|arp|screen|screen2|screen3|screen4|screen5|dev|test-t1|test-t4|test-t2|test-t3|supp|supp2a|supp2b|supp2c}
 TOOLS="$(dirname "$(readlink -f "$0")")"
 source "$TOOLS/hsaqmaodv-env.sh"
 STAMP=$(date +%Y%m%d-%H%M)

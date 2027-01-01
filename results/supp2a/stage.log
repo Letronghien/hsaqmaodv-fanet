@@ -1,0 +1,79 @@
+== stage supp2a, start 2026-12-31 14:04:55, host ns3-uav.us-central1-a.c.project-47721289-7bdf-497d-8e8.internal, user thayhiendaytoan, 8 CPU
+== repo commit 4dc1626 Second supplementary set (supp2a: EWMA-LR, ARP 100 s, dense-network controls; supp2b/c: density and load to 30 seeds); design Section 7.3
+== link modules and scratch files
+== build (-j 8)
+[0/2] Re-checking globbed directories...
+ninja: no work to do.
+Finished executing the following commands:
+/usr/bin/cmake --build /home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/cmake-cache -j 7 --target scratch_hsaqmaodv-sim
+-rwxrwxr-x 1 thayhiendaytoan thayhiendaytoan 569616 Dec 30 11:30 /home/thayhiendaytoan/tvqmaodv-fanet/ns-3-tvqmaodv/build/scratch/ns3.48-hsaqmaodv-sim-optimized
+ok     --protocol=H-SAQMAODV --routingAttrs=Gamma=0
+ok     --protocol=AODV
+ok     --protocol=AOMDV
+ok     --protocol=PMAODV
+ok     --protocol=QMAODV
+ok     --protocol=HQA-R
+ok     --protocol=H-SAQMAODV
+ok     --protocol=H-SAQMAODV --routingAttrs=ProactiveRefresh=true;RefreshHoldoff=2s;RefreshTvi=0.10;RefreshAckThreshold=0.95
+ok     --protocol=AOMDV --routingAttrs=LocalRepair=true
+ok     --protocol=H-SAQMAODV --routingAttrs=LocalRepair=false
+preflight: 10/10 configurations ok
+stage supp2a: 650 runs, 0 done
+[14:07:13] 32/650 done, 0 failed, elapsed 1.8 min
+[14:09:01] 64/650 done, 0 failed, elapsed 3.6 min
+[14:11:26] 96/650 done, 0 failed, elapsed 6.0 min
+[14:15:30] 128/650 done, 0 failed, elapsed 10.1 min
+[14:20:01] 160/650 done, 0 failed, elapsed 14.6 min
+[14:25:27] 192/650 done, 0 failed, elapsed 20.0 min
+[14:31:36] 224/650 done, 0 failed, elapsed 26.2 min
+[14:37:57] 256/650 done, 0 failed, elapsed 32.5 min
+[14:43:14] 288/650 done, 0 failed, elapsed 37.8 min
+[14:47:06] 320/650 done, 0 failed, elapsed 41.7 min
+[14:51:43] 352/650 done, 0 failed, elapsed 46.3 min
+[14:56:06] 384/650 done, 0 failed, elapsed 50.7 min
+[15:02:12] 416/650 done, 0 failed, elapsed 56.8 min
+[15:14:45] 448/650 done, 0 failed, elapsed 69.3 min
+[15:33:57] 480/650 done, 0 failed, elapsed 88.5 min
+[15:58:27] 512/650 done, 0 failed, elapsed 113.0 min
+[16:18:38] 544/650 done, 0 failed, elapsed 133.2 min
+[16:35:05] 576/650 done, 0 failed, elapsed 149.7 min
+[17:02:48] 608/650 done, 0 failed, elapsed 177.4 min
+[17:31:31] 640/650 done, 0 failed, elapsed 206.1 min
+[17:37:43] 650/650 done, 0 failed, elapsed 212.3 min
+stage supp2a: 650 runs, commit(s) ['4dc1626']
+failed runs: 0
+
+condition           protocol     n    PDR%  delay ms     NRL  ctrl kB  choice% off-head%  wall s
+K0-v10/EWMA-LR      H-SAQMAODV  30   93.82      22.8    0.75      407     10.7       1.3    25.6
+K0-v40/EWMA-LR      H-SAQMAODV  30   90.86      40.8    0.94      494     15.1       2.1    27.1
+K0-v70/EWMA-LR      H-SAQMAODV  30   89.12      49.0    1.10      568     17.2       2.8    28.4
+K1-N50/AOMDV+R3     AOMDV       30   58.65     194.6   10.24     3447     16.0       0.0   183.0
+K1-N50/H-SAQMAODV-noR3H-SAQMAODV  30   56.60     195.6   12.97     4151     14.0       4.9   197.9
+K1-N70/AOMDV+R3     AOMDV       30   34.60     357.8   32.22     6381     11.4       0.0   375.1
+K1-N70/H-SAQMAODV-noR3H-SAQMAODV  30   41.55     284.1   26.35     6190     11.6       4.3   365.4
+K1-v10/EWMA-LR      H-SAQMAODV  30   74.65      84.7    2.66     1142     14.6       3.7    58.4
+K1-v40-arp100/AODV  AODV        10   37.26      89.6   10.19     1848      nan       nan    71.4
+K1-v40-arp100/AOMDV AOMDV       10   51.89     102.0    5.52     1613     13.5       0.0    60.0
+K1-v40-arp100/H-SAQMAODVH-SAQMAODV  10   56.24      65.8    3.18     1035     14.5       3.3    49.7
+K1-v40-arp100/H-SAQMAODV+ARH-SAQMAODV  10   53.38      78.9    4.11     1263     15.5       4.0    55.8
+K1-v40-arp100/HQA-R HQA-R       10   53.35      99.4    5.51     1665     12.4       4.3    61.0
+K1-v40-arp100/PMAODVPMAODV      10   53.35     108.3    5.47     1651     11.8       7.1    61.2
+K1-v40-arp100/QMAODVQMAODV      10   49.16      97.0    5.20     1443     12.4       5.1    56.2
+K1-v40/EWMA-LR      H-SAQMAODV  30   74.68     100.7    3.08     1328     15.4       4.2    65.0
+K1-v70/EWMA-LR      H-SAQMAODV  30   73.99     117.1    3.37     1436     15.8       4.3    68.5
+K2-N50/AOMDV+R3     AOMDV       30   22.41     433.8   46.34     5957      6.6       0.0   253.8
+K2-N50/H-SAQMAODV-noR3H-SAQMAODV  30   26.65     353.9   39.19     5899      6.9       2.7   247.9
+K2-N70/AOMDV+R3     AOMDV       30   10.63     545.3  154.94     9440      6.1       0.0   468.0
+K2-N70/H-SAQMAODV-noR3H-SAQMAODV  30   17.00     444.8   85.13     8183      6.1       2.5   410.2
+K2-v10/EWMA-LR      H-SAQMAODV  30   47.75     199.3    8.90     2447      9.4       3.2    88.8
+K2-v40-arp100/AODV  AODV        10   17.69     133.6   37.86     3310      nan       nan    95.6
+K2-v40-arp100/AOMDV AOMDV       10   27.76     125.4   15.55     2412      8.9       0.0    68.0
+K2-v40-arp100/H-SAQMAODVH-SAQMAODV  10   28.31      96.8   11.36     1841      9.2       3.0    58.6
+K2-v40-arp100/H-SAQMAODV+ARH-SAQMAODV  10   30.94     111.4   10.95     1958      9.2       2.9    62.0
+K2-v40-arp100/HQA-R HQA-R       10   26.90     124.3   15.67     2377      8.4       2.9    67.1
+K2-v40-arp100/PMAODVPMAODV      10   26.15     118.6   15.37     2281      8.4       4.9    65.3
+K2-v40-arp100/QMAODVQMAODV      10   28.48     123.7   14.74     2367      8.0       3.6    67.9
+K2-v40/EWMA-LR      H-SAQMAODV  30   44.72     243.2   10.47     2693      9.0       3.1    96.5
+K2-v70/EWMA-LR      H-SAQMAODV  30   44.23     255.9   10.81     2747      8.8       3.1    99.2
+
+== end 2026-12-31 17:37:43, exit code 0

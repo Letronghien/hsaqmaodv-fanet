@@ -35,6 +35,7 @@ Screening, selection and test use disjoint seeds; the configuration was frozen b
 | `dev` | 601-610 | selection among three declared candidates (Section 6.11-6.12) |
 | `test-t1` ... `test-t4` | 701-730 / 701-710 | results of the manuscript (Section 7) |
 | `supp` | 701-730 / 701-710 | supplementary controls and robustness checks after the test, frozen code (Section 7.2) |
+| `supp2a`, `supp2b`, `supp2c` | 701-730 / 711-730 | second supplementary set: EWMA-LR, ARP 100 s, dense-network controls, density and load to 30 seeds (Section 7.3) |
 
 During screening the protocol was called TVQ-MAODV; the labels of those rounds are kept as recorded. The code in this
 repository is identical to the frozen configuration used for the test stages (development commit `d72d4be`).
@@ -46,6 +47,10 @@ pip install numpy scipy matplotlib
 python3 tools/paper/stats.py results/      # Tables 4-6
 python3 tools/paper/stats2.py results/     # seed-level tests, TOST, delay percentiles, density diagnostics
 python3 tools/paper/supp.py results/       # supplementary experiments
+python3 tools/paper/supp2a.py results/     # EWMA-LR, ARP 100 s, dense-network controls
+python3 tools/paper/dens30.py results/     # density, 30 seeds
+python3 tools/paper/load30.py results/     # load, 30 seeds
+python3 tools/paper/fig3diff.py results/ . # Figure 3 (paired differences)
 python3 tools/paper/figs.py results/ .
 ```
 
